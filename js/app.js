@@ -271,7 +271,7 @@ function renderHome(container) {
       <div class="container">
         <div class="pub-manifesto-grid">
           <div class="pub-manifesto-media">
-            <img src="assets/images/science/medical_illustration_anatomy.jpg" alt="Monochrome anatomical neuro-vascular and pulmonary alveolar illustration" loading="lazy">
+            <img src="assets/images/science/medical_illustration_anatomy.jpg" alt="Anatomical neuro-vascular and pulmonary alveolar medical illustration" loading="lazy">
           </div>
           <div class="pub-quote-block">
             <span class="pub-rubric">PUBLICATION PURPOSE · METHODOLOGY</span>
@@ -397,7 +397,7 @@ function renderVisuals(container) {
         <span class="pub-rubric">VISUAL STORYTELLING · PLATES &amp; DIAGRAMS</span>
         <h1>Scientific Diagrams &amp; Medical Illustrations</h1>
         <p style="max-width: 660px; margin-top: 0.65rem;">
-          Monochrome technical schematics, experimental workflows, and anatomical cross-sections designed to illuminate biological mechanisms.
+          Technical schematics, experimental workflows, and anatomical cross-sections designed to illuminate biological mechanisms.
         </p>
       </div>
 
@@ -520,7 +520,7 @@ function renderAbout(container) {
             <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.95rem;">
               <li><strong>— Primary Citations:</strong> Articles cite peer-reviewed journals and landmark clinical literature directly.</li>
               <li><strong>— Mechanism Over Marketing:</strong> Strictly educational; not a clinical clinic, product store, or medical advice substitute.</li>
-              <li><strong>— Visual Precision:</strong> Monochrome schematics strip away decorative noise so biological relationships stay legible.</li>
+              <li><strong>— Visual Precision:</strong> Clean schematics strip away decorative UI clutter so biological relationships and imagery stay legible.</li>
             </ul>
           </div>
 

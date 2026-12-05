@@ -228,7 +228,7 @@ export const ARTICLES = [
     readTime: '7 MIN READ',
     date: 'NOVEMBER 2026',
     image: 'assets/images/science/cellular_microscopy.jpg',
-    imageCaption: 'Monochrome phase-contrast cellular micrography illustrating branching dendritic processes and synaptic spines.',
+    imageCaption: 'Fluorescence microscopy cellular micrography illustrating branching dendritic processes and synaptic spines.',
     diagram: SCIENTIFIC_DIAGRAMS.synapticMicroglia,
     diagramCaption: 'FIG. 04: Complement C1q/C3 opsonization tags under-stimulated synaptic terminals for CR3-mediated microglial pruning.',
     excerpt: 'Long viewed solely as defensive housekeepers of the central nervous system, microglia act as precision sculptors—selectively eliminating redundant synapses through classical immune complement tags.',
