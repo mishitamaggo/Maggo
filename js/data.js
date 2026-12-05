@@ -1,366 +1,433 @@
-// MAGGO · Fashion Magazine Editorial Data Store
+// MISHITA MAGGO · Biotechnology-Led Healthcare Education Data Store
+// Strictly monochrome editorial figures (#FFFFFF, #000000, #BDBDBD)
 
-export const EDITORIAL_FEATURES = [
-  {
-    id: 'editorial-manifesto',
-    tag: 'COVER STORY · THE MANIFESTO',
-    title: 'The Architecture of Continuity',
-    subtitle: 'How an only daughter turned a patriarchal anxiety into an enduring design publication.',
-    image: 'assets/images/designs/pattachitra_model.jpg',
-    excerpt: 'Rooted in the ancient concept of lineage, MAGGO translates 800 years of regional Indian handcraft into sharp architectural workwear, executive suiting, and sculptural brushed gold.'
-  },
-  {
-    id: 'editorial-working-wardrobe',
-    tag: 'FEATURE · MODERN INDIAN WORKWEAR',
-    title: 'The Working Wardrobe: Tradition on a Tuesday',
-    subtitle: 'Why Indian clothing doesn\'t need to be reserved for weddings.',
-    image: 'assets/images/designs/kantha_model.jpg',
-    excerpt: 'For decades, our options were polarized between Western corporate suiting and heavily embroidered wedding wear. What do we wear on an ordinary Tuesday when we lead a team?'
-  },
-  {
-    id: 'editorial-craft-intelligence',
-    tag: 'ESSAY · CRAFT INTELLIGENCE',
-    title: 'The Quiet Power of Indian Textiles',
-    subtitle: 'From Chanderi to Khadi: the breathability and soul of hand-spun fabric.',
-    image: 'assets/images/designs/couture_runway_gown_02.jpg',
-    excerpt: 'The real soul of Indian craft lies in quiet intelligence: the breathability of 100-count handspun khadi, the gossamer drape of unbleached Chanderi silk, the organic weight of hand-cast silver.'
-  },
-  {
-    id: 'editorial-suiting',
-    tag: 'PORTFOLIO · EXECUTIVE SUITING',
-    title: 'The New Indian Power Suit',
-    subtitle: 'Unbleached Irish linen meets Mithila songbirds.',
-    image: 'assets/images/designs/matsya_linen_blazer.jpg',
-    excerpt: 'The executive power suit reimagined through Indian heritage. Sacred fish and lapel songbird motifs embroidered on unbleached Irish flax linen.'
-  },
-  {
-    id: 'editorial-couture',
-    tag: 'SALON · RUNWAY COUTURE',
-    title: 'A Soaring Statement of Grace',
-    subtitle: 'The MAGGO curated couture designs.',
-    image: 'assets/images/designs/couture_slit_gown_front.jpg',
-    excerpt: 'Tradition wears a new world. Temple maiden panels, sheer unbleached Chanderi organza, and floating capes designed for moments of pure transcendence.'
-  }
-];
+export const SCIENTIFIC_DIAGRAMS = {
+  baseEditing: `
+    <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram comparing CRISPR Double-Strand Break with Base Editing">
+      <rect width="640" height="340" fill="#FFFFFF"/>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 01 — PROGRAMMABLE NUCLEOTIDE CONVERSION</text>
+      <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
-export const LOOKBOOK_ITEMS = [
-  {
-    id: 'look-kantha',
-    lookNumber: '01',
-    title: 'The Kantha Stitched Waistcoat',
-    subtitle: 'Bengal Kantha running stitches reimagined on tailored linen-cotton',
-    tagline: 'Tradition in a new rhythm. Wear what you value.',
-    image: 'assets/images/designs/kantha_board.jpg',
-    modelImage: 'assets/images/designs/kantha_model.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Tailored Waistcoats',
-    craft: 'Linen-Cotton Weave with Kantha Stitching · Crafted in collaboration with Bengal Kantha artisans',
-    origin: 'Bengal · Handcrafted',
-    description: 'Inspired by the Bengal Kantha tradition, this piece reimagines historic running hand-stitches in a clean, contemporary silhouette: subtle, intentional, and made for your everyday ambitions.'
-  },
-  {
-    id: 'look-kutch',
-    lookNumber: '02',
-    title: 'The Kutch Heritage Waistcoat',
-    subtitle: 'Geometric Kutch embroidery borders on structured tailored vest',
-    tagline: 'Tradition looks good on workdays too. Craft moves with you.',
-    image: 'assets/images/designs/kutch_board.jpg',
-    modelImage: 'assets/images/designs/kutch_model.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Tailored Waistcoats',
-    craft: 'Raw Textured Cotton & Kutch Threadwork · Multi-thread geometric diamond embroidery',
-    origin: 'Kutch, Gujarat · Handcrafted',
-    description: 'Rooted in the vibrant embroidery traditions of Kutch, this piece celebrates geometry, resilience, and quiet boldness: reimagined for your everyday grind.'
-  },
-  {
-    id: 'look-pattachitra',
-    lookNumber: '03',
-    title: 'The Pattachitra Storyteller Waistcoat',
-    subtitle: '800-year-old Odisha art form reimagined for modern executive workwear',
-    tagline: 'Rooted in art. Made for what\'s next. Carry stories further.',
-    image: 'assets/images/designs/pattachitra_board.jpg',
-    modelImage: 'assets/images/designs/pattachitra_model.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Tailored Waistcoats',
-    craft: 'Fine Combed Canvas & Natural Pigment Artistry · Traditional lotus and elephant motifs',
-    origin: 'Raghurajpur, Odisha · Handcrafted',
-    description: 'An 800-year-old art form from Odisha, Pattachitra is celebrated for its intricate storytelling, bold outlines, and harmonious mineral pigments. Reimagined for modern workwear: subtle, refined, and timeless.'
-  },
-  {
-    id: 'look-kalamkari',
-    lookNumber: '04',
-    title: 'The Kalamkari Power Waistcoat',
-    subtitle: 'Timeless floral vine and sacred songbird motifs with custom printed facing',
-    tagline: 'Indian artistry reimagined for modern workspaces. Work. Create. Belong.',
-    image: 'assets/images/designs/kalamkari_board.jpg',
-    modelImage: 'assets/images/designs/kalamkari_model.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Tailored Waistcoats',
-    craft: 'Unbleached Handloom Cotton & Kalamkari Pen Art · Hand-drawn with botanical dyes',
-    origin: 'Srikalahasti, Andhra Pradesh · Handcrafted',
-    description: 'Inspired by Kalamkari: timeless stories told through modern lines. Features an undulating vine and songbird branch running organically across the chest and pocket.'
-  },
-  {
-    id: 'look-mithila',
-    lookNumber: '05',
-    title: 'The Mithila Bird & Lotus Tailored Waistcoat',
-    subtitle: 'Fine unbleached linen vest with asymmetric shoulder vine, perched songbird & back finials',
-    tagline: 'Poetic tailoring for the modern desk. Precision meets Mithila heritage.',
-    image: 'assets/images/designs/mithila_waistcoat_board.jpg',
-    modelImage: 'assets/images/designs/mithila_waistcoat_model.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Tailored Waistcoats',
-    craft: 'Fine Unbleached Textured Linen & Mineral Ink Artwork · Botanical flora and needle-outlined motifs',
-    origin: 'Bihar, Mithila · Handcrafted',
-    description: 'A study in organic balance. Features an asymmetric right shoulder floral sprig, while the lower left bodice showcases a perched songbird nestled among blooming lotus flowers.'
-  },
-  {
-    id: 'look-phulkari',
-    lookNumber: '06',
-    title: 'The Phulkari Workday Co-Ord Set',
-    subtitle: 'Relaxed button-down shirt and tailored wide-leg trousers with geometric Phulkari',
-    tagline: 'Heritage stitches for a brighter workday. For the 9 to 5 and beyond.',
-    image: 'assets/images/designs/phulkari_board.jpg',
-    modelImage: 'assets/images/designs/phulkari_model.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Co-Ord Sets',
-    craft: 'Breathable Handloom Cotton Twill & Silk Thread Embroidery · Geometric Phulkari in magenta, amber, and pine',
-    origin: 'Punjab · Handcrafted',
-    description: 'A contemporary power co-ord designed for the 9-to-5 and beyond. Clean, relaxed tailoring meets the geometric dynamism of Punjab\'s Phulkari craft.'
-  },
-  {
-    id: 'look-madhubani-peacock',
-    lookNumber: '07',
-    title: 'The Madhubani Peacock Artisan Shirt',
-    subtitle: 'Mithila Madhubani peacock feather & lotus blooms on crisp tailored cotton',
-    tagline: 'Art for your everyday. Tradition moves with you.',
-    image: 'assets/images/designs/madhubani_peacock_shirt.jpg',
-    modelImage: 'assets/images/designs/madhubani_peacock_shirt.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Artisan Shirts',
-    craft: 'Handspun Fine Combed Cotton & Natural Mineral Inks · Hand-drawn with bamboo nibs',
-    origin: 'Bihar, Mithila · Handcrafted',
-    description: 'A wearable testament to ancient Mithila storytelling. Hand-drawn using traditional fine bamboo nibs and natural mineral inks, featuring a stylized peacock feather with jewel turquoise and ochre eye.'
-  },
-  {
-    id: 'look-madhubani-birds',
-    lookNumber: '08',
-    title: 'The Madhubani Songbird & Tree of Life Shirt',
-    subtitle: 'Symmetrical Madhubani Tree of Life with twin sacred birds on tailored shirt',
-    tagline: 'Tradition moves with you. Art for your everyday.',
-    image: 'assets/images/designs/madhubani_birds_shirt.jpg',
-    modelImage: 'assets/images/designs/madhubani_birds_shirt.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Artisan Shirts',
-    craft: 'Fine Combed Khadi Cotton Twill · Hand-painted botanical creepers and sacred avian motifs',
-    origin: 'Bihar · Handcrafted',
-    description: 'Understated yet commanding. The back reveals a grand, symmetrical Madhubani Tree of Life with two facing songbirds symbolizing balance and prosperity.'
-  },
-  {
-    id: 'look-phulkari-v2',
-    lookNumber: '09',
-    title: 'The Phulkari Chevron Co-Ord (Edition II)',
-    subtitle: 'Relaxed shirt with symmetric collar embroidery & wide-leg pleated trousers',
-    tagline: 'Heritage stitches for a brighter workday. For the 9 to 5 and beyond.',
-    image: 'assets/images/designs/phulkari_coord_v2.jpg',
-    modelImage: 'assets/images/designs/phulkari_coord_v2.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Co-Ord Sets',
-    craft: 'Handloom Cotton Twill with Pat Silk Floss · Geometric Phulkari arrow & leaf chevrons',
-    origin: 'Punjab · Handcrafted',
-    description: 'Edition II of our celebrated Phulkari power set. Introduces symmetric Phulkari embroidery on both collar wings, a centered front panel strip, and vertical back spine accent.'
-  },
-  {
-    id: 'look-matsya-blazer',
-    lookNumber: '10',
-    title: 'The Matsya & Songbird Tailored Linen Suit',
-    subtitle: 'Unbleached natural linen blazer suit with Mithila sacred Matsya and lapel songbird',
-    tagline: 'A symbol of fertility, intellect, and graceful movement for the modern leader.',
-    image: 'assets/images/designs/matsya_linen_blazer.jpg',
-    modelImage: 'assets/images/designs/matsya_linen_blazer.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Tailored Blazers & Suits',
-    craft: 'Pure Heavyweight Unbleached Irish Linen · Hand-embroidered Mithila motifs in sepia, terracotta, and olive',
-    origin: 'Kashmir · Handcrafted',
-    description: 'The executive power suit reimagined through Indian heritage. The left notched lapel features a peaceful songbird perched on leafy sprigs. The lower left pocket displays the sacred Mithila Matsya swimming through blooming lotuses.'
-  },
-  {
-    id: 'look-sage-blazer',
-    lookNumber: '11',
-    title: 'The Sage Green Winged Songbird Blazer Suit',
-    subtitle: 'Relaxed fine linen-wool blazer in mineral sage green with outstretched silk songbirds',
-    tagline: 'Poetry in power dressing. Indigo wings on mineral sage.',
-    image: 'assets/images/designs/sage_songbird_blazer.jpg',
-    modelImage: 'assets/images/designs/sage_songbird_blazer.jpg',
-    collection: 'Indie Office Collection',
-    subcategory: 'Tailored Blazers & Suits',
-    craft: 'Fine Wool-Linen Tropical Suiting Blend · Yarn dyed in calming mineral sage green with multi-color silk floss needlework',
-    origin: 'Kashmir · Handcrafted',
-    description: 'An extraordinary expression of quiet authority. The left upper breast features a descending royal blue and gold songbird with wings outstretched amidst cherry blossoms.'
-  },
-  {
-    id: 'look-nayika-gown',
-    lookNumber: '12',
-    title: 'The Nayika Bishop-Sleeve Couture Gown',
-    subtitle: 'Grand tiered unbleached Chanderi silk gown with miniature temple maiden art',
-    tagline: 'Indian craft for a more human tomorrow. A personal legacy on the runway.',
-    image: 'assets/images/designs/couture_runway_gown_02.jpg',
-    modelImage: 'assets/images/designs/couture_runway_gown_02.jpg',
-    collection: 'Runway Couture',
-    subcategory: 'Couture & Gowns',
-    craft: 'Pure Handloom Chanderi Silk & Cotton Muslin · Gossamer handwoven layers with hand-painted border panel',
-    origin: 'Chanderi & Odisha · Handcrafted',
-    description: 'The crowning statement of the MAGGO runway collection. Cut with an architectural square neckline and romantic bishop sleeves with hand-painted cuffs.'
-  },
-  {
-    id: 'look-surya-gown',
-    lookNumber: '13',
-    title: 'The Surya Flared Botanical Runway Gown',
-    subtitle: 'Dramatic 360° flounced unbleached silk gown with sepia botanical leaf silhouettes',
-    tagline: 'A dramatic swirl of heritage and modern proportion.',
-    image: 'assets/images/designs/couture_runway_gown_01.jpg',
-    modelImage: 'assets/images/designs/couture_runway_gown_01.jpg',
-    collection: 'Runway Couture',
-    subcategory: 'Couture & Gowns',
-    craft: 'Hand-reeled Tussar Silk Organza · Ultra-lightweight crisp silk with hand-drawn sepia washes',
-    origin: 'Bhagalpur · Handcrafted',
-    description: 'Conceived for moments of pure transcendence. The voluminous circle skirt swirls in 360-degree motion, adorned with hand-painted sepia botanical leaves.'
-  },
-  {
-    id: 'look-mandira-gown',
-    lookNumber: '14',
-    title: 'The Mandira Slit Gown & Floating Temple Cape',
-    subtitle: 'Strappy tiered silk organza gown with high architectural slit and temple maiden cape',
-    tagline: 'Tradition wears a new world. A soaring statement of grace.',
-    image: 'assets/images/designs/couture_slit_gown_front.jpg',
-    modelImage: 'assets/images/designs/couture_slit_gown_dual.jpg',
-    collection: 'Runway Couture',
-    subcategory: 'Couture & Gowns',
-    craft: 'Unbleached Handloom Chanderi Organza & Hand-Painted Narrative Panels · Multi-tiered crinoline layers',
-    origin: 'Raghurajpur, Odisha · Handcrafted',
-    description: 'A masterpiece from the MAGGO runway showcase. The front reveals a sculpted bustier with clean geometric cut-out and an architectural high slit framed by hand-painted temple borders.'
-  }
-];
+      <!-- Left Panel: Canonical CRISPR-Cas9 -->
+      <rect x="24" y="60" width="280" height="252" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+      <text x="40" y="84" font-family="Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="1" fill="#000000">A. CANONICAL CAS9 (DSB)</text>
+      <!-- DNA Strands Broken -->
+      <line x1="48" y1="145" x2="144" y2="145" stroke="#000000" stroke-width="2.5"/>
+      <line x1="176" y1="145" x2="280" y2="145" stroke="#000000" stroke-width="2.5"/>
+      <line x1="48" y1="175" x2="144" y2="175" stroke="#000000" stroke-width="2.5"/>
+      <line x1="176" y1="175" x2="280" y2="175" stroke="#000000" stroke-width="2.5"/>
+      <!-- Base pairs -->
+      <line x1="68" y1="145" x2="68" y2="175" stroke="#BDBDBD" stroke-width="1.5"/>
+      <line x1="94" y1="145" x2="94" y2="175" stroke="#BDBDBD" stroke-width="1.5"/>
+      <line x1="120" y1="145" x2="120" y2="175" stroke="#BDBDBD" stroke-width="1.5"/>
+      <line x1="202" y1="145" x2="202" y2="175" stroke="#BDBDBD" stroke-width="1.5"/>
+      <line x1="228" y1="145" x2="228" y2="175" stroke="#BDBDBD" stroke-width="1.5"/>
+      <line x1="254" y1="145" x2="254" y2="175" stroke="#BDBDBD" stroke-width="1.5"/>
+      <!-- Scissor Cut Indicator -->
+      <line x1="160" y1="120" x2="160" y2="198" stroke="#000000" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <rect x="122" y="216" width="76" height="24" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+      <text x="160" y="232" text-anchor="middle" font-family="monospace" font-size="10" fill="#000000">NHEJ INDELS</text>
+      <text x="40" y="274" font-family="Inter, sans-serif" font-size="11" fill="#000000">Double-strand cleavage triggers</text>
+      <text x="40" y="290" font-family="Inter, sans-serif" font-size="11" fill="#000000">stochastic insertions/deletions.</text>
 
-export const JEWELRY_PIECES = [
-  {
-    id: 'jewel-patra-emerald',
-    title: 'The Patra Emerald & Baroque Pearl Earrings',
-    subtitle: 'Undulating brushed gold leaf forms with pear-cut emerald doublet and cascading baroque pearls',
-    image: 'assets/images/designs/jewelry_emerald_earrings_still.jpg',
-    modelImage: 'assets/images/designs/jewelry_emerald_earrings_model.jpg',
-    subcategory: 'Earrings',
-    craft: '18k Brushed Gold Vermeil & Natural Baroque Pearls',
-    origin: 'Jaipur · Handcrafted',
-    description: 'An architectural union of botanical curve and organic sea treasure.'
-  },
-  {
-    id: 'jewel-vansh-choker',
-    title: 'The Lineage Asymmetrical Leaf Torc Choker',
-    subtitle: 'Minimalist brushed gold torc collar with floating baroque pearl and sculpted petal terminal',
-    image: 'assets/images/designs/jewelry_leaf_collar_choker.jpg',
-    modelImage: 'assets/images/designs/jewelry_leaf_collar_choker.jpg',
-    subcategory: 'Necklaces & Collars',
-    craft: 'Solid 925 Silver with 18k Brushed Gold Vermeil',
-    origin: 'Jaipur · Handcrafted',
-    description: 'A sleek rigid collar creating an asymmetrical tension between a lone baroque pearl and a sculpted petal.'
-  },
-  {
-    id: 'jewel-padma-ring',
-    title: 'The Padma Crimson Petal Statement Ring',
-    subtitle: 'Undulating brushed gold petal cocktail ring centered with a cabochon ruby doublet',
-    image: 'assets/images/designs/jewelry_ruby_petal_ring.jpg',
-    modelImage: 'assets/images/designs/jewelry_ruby_petal_ring.jpg',
-    subcategory: 'Rings',
-    craft: '18k Brushed Gold Vermeil & Ruby Cabochon',
-    origin: 'Jaipur · Handcrafted',
-    description: 'A miniature sculpture for the hand holding a deep crimson ruby cabochon at its heart.'
-  },
-  {
-    id: 'jewel-tarang-cuff',
-    title: 'The Tarang Undulating Petal Cuff & Pearl Drops',
-    subtitle: 'Brushed gold sculptural wave cuff with delicate dangling pearl tassels',
-    image: 'assets/images/designs/jewelry_undulating_pearl_cuff.jpg',
-    modelImage: 'assets/images/designs/jewelry_undulating_pearl_cuff.jpg',
-    subcategory: 'Cuffs & Bracelets',
-    craft: '18k Brushed Gold Vermeil & Freshwater Pearls',
-    origin: 'Jaipur · Handcrafted',
-    description: 'An organic fluid silhouette that wraps around the wrist with delicate baroque pearl drops.'
-  },
-  {
-    id: 'jewel-kesh-hairpin',
-    title: 'The Kesh Sculptural Floral Hairpin',
-    subtitle: 'Architectural hairpin in brushed gold with pearl bloom cluster and cascading tassel drops',
-    image: 'assets/images/designs/jewelry_kesh_hairpin.jpg',
-    modelImage: 'assets/images/designs/jewelry_kesh_hairpin.jpg',
-    subcategory: 'Hair Adornments',
-    craft: '18k Brushed Gold Vermeil, Seed Pearls & Crimson Gemstone',
-    origin: 'Jaipur · Handcrafted',
-    description: 'A contemporary renaissance of traditional Indian hair jewelry with a rosette of seed pearls.'
-  }
-];
+      <!-- Right Panel: Cytosine/Adenine Base Editor -->
+      <rect x="336" y="60" width="280" height="252" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="352" y="84" font-family="Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="1" fill="#000000">B. NICKASE BASE EDITOR</text>
+      <!-- Intact DNA Bubble -->
+      <path d="M 360 145 L 430 145 Q 476 122 522 145 L 592 145" fill="none" stroke="#000000" stroke-width="2.5"/>
+      <path d="M 360 175 L 430 175 Q 476 198 522 175 L 592 175" fill="none" stroke="#000000" stroke-width="2.5"/>
+      <!-- Deaminase Enzyme Box -->
+      <rect x="444" y="102" width="64" height="24" fill="#000000"/>
+      <text x="476" y="118" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#FFFFFF">DEAMINASE</text>
+      <!-- Point Conversion -->
+      <circle cx="476" cy="145" r="7" fill="#000000"/>
+      <text x="476" y="164" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#000000">C → T</text>
+      <rect x="418" y="216" width="116" height="24" fill="#000000"/>
+      <text x="476" y="232" text-anchor="middle" font-family="monospace" font-size="10" fill="#FFFFFF">SINGLE-BASE EDIT</text>
+      <text x="352" y="274" font-family="Inter, sans-serif" font-size="11" fill="#000000">Direct chemical conversion without</text>
+      <text x="352" y="290" font-family="Inter, sans-serif" font-size="11" fill="#000000">severing both DNA backbones.</text>
+    </svg>
+  `,
 
-export const PILLARS = [
-  {
-    devanagari: '',
-    title: 'Indie Craft',
-    summary: 'Honoring regional master embroiderers, weavers, and metal casters across India.',
-    description: 'From Bengal Kantha stitches and Kutch geometric needlework to Odisha Pattachitra and Andhra Kalamkari, we celebrate authentic Indian craft traditions reimagined for contemporary life.'
-  },
-  {
-    devanagari: '',
-    title: 'Bespoke',
-    summary: 'Made-to-measure garments shaped through personal dialogue.',
-    description: 'Luxury is personal alignment. We offer made-to-measure cuts with custom shoulder slopes, hem heights, and chest contouring, accommodating real bodies with dignity, precision, and zero excess.'
-  },
-  {
-    devanagari: '',
-    title: 'Timeless Minimalism',
-    summary: 'Quiet Indian identity expressed through cut, cloth, drape, and stitch, not loud costume.',
-    description: 'Indian design does not have to be loud, heavily embellished, or reserved for weddings. We place heritage stitches on clean silhouettes so they become everyday power pieces for real life.'
-  }
-];
+  lnpDelivery: `
+    <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of Lipid Nanoparticle Endosomal Escape">
+      <rect width="640" height="340" fill="#FFFFFF"/>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 02 — IONIZABLE LNP ENDOSOMAL ESCAPE</text>
+      <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
-export const JOURNAL_ENTRIES = [
+      <!-- Step 1: Neutral pH Bloodstream -->
+      <rect x="24" y="64" width="180" height="244" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+      <text x="38" y="88" font-family="monospace" font-size="10" fill="#000000">01 · pH 7.4 (NEUTRAL)</text>
+      <circle cx="114" cy="166" r="44" fill="#FFFFFF" stroke="#000000" stroke-width="2" stroke-dasharray="5 3"/>
+      <circle cx="114" cy="166" r="34" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+      <path d="M 96 162 Q 105 152 114 162 T 132 162" fill="none" stroke="#000000" stroke-width="2"/>
+      <path d="M 96 174 Q 105 164 114 174 T 132 174" fill="none" stroke="#000000" stroke-width="2"/>
+      <text x="114" y="254" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">Uncharged lipid shell</text>
+      <text x="114" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">shields mRNA in serum.</text>
+
+      <!-- Arrow 1 -->
+      <line x1="208" y1="184" x2="226" y2="184" stroke="#000000" stroke-width="1.5"/>
+      <polygon points="224,180 232,184 224,188" fill="#000000"/>
+
+      <!-- Step 2: Endosomal Acidification -->
+      <rect x="234" y="64" width="176" height="244" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+      <text x="248" y="88" font-family="monospace" font-size="10" fill="#000000">02 · pH 5.5 (ENDOSOME)</text>
+      <circle cx="322" cy="166" r="52" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <circle cx="322" cy="166" r="28" fill="#000000"/>
+      <text x="322" y="170" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">+ H+</text>
+      <text x="322" y="254" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">Protonation disrupts</text>
+      <text x="322" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">anionic endosome wall.</text>
+
+      <!-- Arrow 2 -->
+      <line x1="414" y1="184" x2="432" y2="184" stroke="#000000" stroke-width="1.5"/>
+      <polygon points="430,180 438,184 430,188" fill="#000000"/>
+
+      <!-- Step 3: Cytosolic Translation -->
+      <rect x="440" y="64" width="176" height="244" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="454" y="88" font-family="monospace" font-size="10" font-weight="700" fill="#000000">03 · CYTOSOL RELEASE</text>
+      <path d="M 468 158 Q 492 138 518 158 T 568 158" fill="none" stroke="#000000" stroke-width="2.5"/>
+      <ellipse cx="518" cy="158" rx="18" ry="12" fill="#000000"/>
+      <ellipse cx="518" cy="172" rx="14" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="528" y="210" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#000000">RIBOSOME TRANSLATION</text>
+      <text x="528" y="254" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">Intact transcript</text>
+      <text x="528" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">synthesizes protein.</text>
+    </svg>
+  `,
+
+  ctdnaFragmentomics: `
+    <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cell-free DNA fragmentomics size distribution graph">
+      <rect width="640" height="340" fill="#FFFFFF"/>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 03 — CELL-FREE DNA FRAGMENTOMICS SIGNATURE</text>
+      <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
+
+      <!-- Axes -->
+      <line x1="80" y1="265" x2="585" y2="265" stroke="#000000" stroke-width="1.5"/>
+      <line x1="80" y1="75" x2="80" y2="265" stroke="#000000" stroke-width="1.5"/>
+      <!-- Grid lines -->
+      <line x1="80" y1="200" x2="585" y2="200" stroke="#BDBDBD" stroke-width="0.75" stroke-dasharray="3 3"/>
+      <line x1="80" y1="135" x2="585" y2="135" stroke="#BDBDBD" stroke-width="0.75" stroke-dasharray="3 3"/>
+
+      <!-- Healthy Nucleosomal Peak (~167 bp) -->
+      <path d="M 100 265 Q 240 262 320 220 Q 380 86 420 220 Q 470 262 560 265" fill="none" stroke="#BDBDBD" stroke-width="2.5"/>
+      <line x1="382" y1="120" x2="382" y2="265" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="4 3"/>
+      <rect x="394" y="95" width="128" height="22" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+      <text x="458" y="110" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#000000">HEALTHY cfDNA (~167 bp)</text>
+
+      <!-- Tumor-derived ctDNA Shifted Peak (~145 bp) -->
+      <path d="M 100 265 Q 190 258 250 185 Q 295 108 335 195 Q 380 258 510 265" fill="none" stroke="#000000" stroke-width="2.5"/>
+      <line x1="294" y1="135" x2="294" y2="265" stroke="#000000" stroke-width="1" stroke-dasharray="4 3"/>
+      <rect x="132" y="95" width="136" height="22" fill="#000000"/>
+      <text x="200" y="110" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#FFFFFF">TUMOR ctDNA (~145 bp)</text>
+
+      <!-- Axis Labels -->
+      <text x="332" y="295" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">FRAGMENT LENGTH (BASE PAIRS)</text>
+      <text x="38" y="170" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000" transform="rotate(-90 38 170)">FREQUENCY</text>
+      <text x="160" y="280" font-family="monospace" font-size="9.5" fill="#000000">100 bp</text>
+      <text x="282" y="280" font-family="monospace" font-size="9.5" fill="#000000">145 bp</text>
+      <text x="370" y="280" font-family="monospace" font-size="9.5" fill="#000000">167 bp</text>
+      <text x="490" y="280" font-family="monospace" font-size="9.5" fill="#000000">220 bp</text>
+    </svg>
+  `,
+
+  synapticMicroglia: `
+    <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Complement-mediated synaptic pruning by microglia">
+      <rect width="640" height="340" fill="#FFFFFF"/>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 04 — COMPLEMENT-TAGGED SYNAPTIC PRUNING</text>
+      <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
+
+      <!-- Strong Synapse -->
+      <rect x="24" y="64" width="280" height="244" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+      <text x="40" y="88" font-family="monospace" font-size="10" fill="#000000">A. HIGH-ACTIVITY SYNAPSE</text>
+      <path d="M 70 140 L 145 140 C 165 140 165 180 145 180 L 70 180" fill="none" stroke="#000000" stroke-width="2.5"/>
+      <path d="M 258 140 L 185 140 C 165 140 165 180 185 180 L 258 180" fill="none" stroke="#000000" stroke-width="2.5"/>
+      <circle cx="136" cy="154" r="3" fill="#000000"/>
+      <circle cx="144" cy="166" r="3" fill="#000000"/>
+      <circle cx="130" cy="166" r="3" fill="#000000"/>
+      <rect x="40" y="218" width="248" height="26" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+      <text x="164" y="235" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#000000">CD47 "DO NOT EAT" SIGNAL</text>
+      <text x="40" y="274" font-family="Inter, sans-serif" font-size="11" fill="#000000">Preserved during circuit refinement.</text>
+
+      <!-- Tagged Weak Synapse -->
+      <rect x="336" y="64" width="280" height="244" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="352" y="88" font-family="monospace" font-size="10" font-weight="700" fill="#000000">B. C1q / C3 MICROGLIAL PHAGOCYTOSIS</text>
+      <path d="M 378 140 L 448 140 C 464 140 464 180 448 180 L 378 180" fill="none" stroke="#BDBDBD" stroke-width="2" stroke-dasharray="4 2"/>
+      <!-- C1q/C3 tags -->
+      <circle cx="456" cy="144" r="5" fill="#000000"/>
+      <circle cx="458" cy="176" r="5" fill="#000000"/>
+      <!-- Microglia engulfing -->
+      <path d="M 480 120 Q 520 110 550 135 Q 575 160 545 190 Q 510 205 478 184 Q 496 160 480 120 Z" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+      <text x="524" y="164" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#000000">CR3</text>
+      <rect x="352" y="218" width="248" height="26" fill="#000000"/>
+      <text x="476" y="235" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#FFFFFF">C1q OPSONIZATION → PRUNING</text>
+      <text x="352" y="274" font-family="Inter, sans-serif" font-size="11" fill="#000000">Weak terminals selectively cleared.</text>
+    </svg>
+  `,
+
+  trialAttrition: `
+    <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biologic Drug Development Attrition Funnel">
+      <rect width="640" height="340" fill="#FFFFFF"/>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 05 — TRANSLATIONAL EVIDENCE PIPELINE</text>
+      <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
+
+      <!-- Bars representing survival rate across phases -->
+      <rect x="48" y="76" width="544" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="64" y="99" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">PRECLINICAL CANDIDATES</text>
+      <text x="576" y="99" text-anchor="end" font-family="monospace" font-size="11" fill="#000000">100% ENTERING IND</text>
+
+      <rect x="98" y="126" width="444" height="36" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+      <text x="114" y="149" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">PHASE I · SAFETY &amp; PK</text>
+      <text x="526" y="149" text-anchor="end" font-family="monospace" font-size="11" fill="#000000">~52% ADVANCE</text>
+
+      <rect x="168" y="176" width="304" height="36" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+      <text x="184" y="199" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">PHASE II · PROOF OF MECHANISM</text>
+      <text x="456" y="199" text-anchor="end" font-family="monospace" font-size="11" fill="#000000">~28% ADVANCE</text>
+
+      <rect x="218" y="226" width="204" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="232" y="249" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">PHASE III · EFFICACY</text>
+      <text x="408" y="249" text-anchor="end" font-family="monospace" font-size="11" fill="#000000">~11%</text>
+
+      <rect x="260" y="276" width="120" height="36" fill="#000000"/>
+      <text x="320" y="299" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">APPROVED: ~8–10%</text>
+    </svg>
+  `
+};
+
+export const ARTICLES = [
   {
-    id: 'journal-01',
+    id: 'art-crispr-base-editing',
+    issue: 'ISSUE 01 · GENOMIC MEDICINE',
+    category: 'Emerging Healthcare Technologies',
+    title: 'Base Editing & Beyond: Programmable Enzymes Without Double-Strand Breaks',
+    subtitle: 'How catalytically impaired Cas9 fused with cytidine and adenine deaminases enables single-letter DNA repair for monogenic disorders.',
+    author: 'Mishita Maggo',
+    readTime: '8 MIN READ',
+    date: 'DECEMBER 2026',
+    image: 'assets/images/science/hero_biotech_lab.jpg',
+    imageCaption: 'Optical bench and microfluidic slides prepared for single-cell genotyping analysis.',
+    diagram: SCIENTIFIC_DIAGRAMS.baseEditing,
+    diagramCaption: 'FIG. 01: Structural comparison between canonical Cas9 double-strand cleavage and targeted deaminase base editing.',
+    excerpt: 'Traditional gene editing relies on breaking both DNA backbones and hoping cellular repair pathways fix the gap cleanly. Base and prime editors bypass double-strand breaks altogether—rewriting point mutations chemically.',
+    body: [
+      'Most severe inherited genetic conditions arise not from large chromosomal rearrangements, but from single-nucleotide point mutations—a lone guanine where an adenine belongs, or a cytosine converted to thymine. Early CRISPR-Cas9 systems solved the targeting problem brilliantly, yet their reliance on creating double-strand DNA breaks (DSBs) carried biological risk: unwanted insertions, deletions, chromosomal translocations, and activation of p53 stress responses.',
+      'Base editing shifts the biochemical strategy from molecular scissors to molecular pencils. By disabling one of the two catalytic nuclease domains of Cas9—converting it into a DNA "nickase"—and fusing it to a single-stranded DNA deaminase enzyme, researchers can chemically convert one DNA base directly into another within a narrow editing window (typically nucleotides 4 through 8 along the protospacer).',
+      'Recent clinical readouts in hereditary transthyretin amyloidosis, sickle cell disease, and heterozygous familial hypercholesterolemia demonstrate why reduced genomic collateral matters. Instead of disrupting an entire gene locus to compensate for a defective pathway, ex vivo and in vivo base editors restore the native physiological reading frame without fracturing chromosomal architecture.',
+      'Remaining translational hurdles center on bystander editing—when multiple identical bases sit inside the catalytic window—and delivery specificity beyond hepatocytes. Next-generation engineered deaminases with narrowed active pockets, paired with extrahepatic lipid nanoparticles, represent the defining engineering frontier of translational genomics.'
+    ],
+    citations: [
+      'Komor AC et al. "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage." Nature 533, 420–424 (2016).',
+      'Anzalone AV, Koblan LW, Liu DR. "Genome editing with CRISPR–Cas nucleases, base editors, transposases and prime editors." Nature Biotechnology 38, 824–844 (2020).'
+    ]
+  },
+  {
+    id: 'art-neural-plasticity',
+    issue: 'ISSUE 02 · NEUROBIOLOGY',
+    category: 'Human Biology',
+    title: 'Synaptic Pruning & Adult Neuroplasticity: How Microglia Sculpt Human Memory',
+    subtitle: 'Far beyond static scaffolding, resident immune cells continuously remodel cortical circuits using complement cascade proteins.',
+    author: 'Mishita Maggo',
+    readTime: '7 MIN READ',
+    date: 'NOVEMBER 2026',
+    image: 'assets/images/science/cellular_microscopy.jpg',
+    imageCaption: 'Monochrome phase-contrast cellular micrography illustrating branching dendritic processes and synaptic spines.',
+    diagram: SCIENTIFIC_DIAGRAMS.synapticMicroglia,
+    diagramCaption: 'FIG. 04: Complement C1q/C3 opsonization tags under-stimulated synaptic terminals for CR3-mediated microglial pruning.',
+    excerpt: 'Long viewed solely as defensive housekeepers of the central nervous system, microglia act as precision sculptors—selectively eliminating redundant synapses through classical immune complement tags.',
+    body: [
+      'Neuroscience spent much of the twentieth century treating glial cells as metabolic glue while assigning memory consolidation exclusively to electrical firing between neurons. Two-photon live imaging over the past decade overturned that hierarchy: microglial processes physically palpate individual dendritic spines in real time, sampling biochemical activity across cortical networks.',
+      'Crucially, synaptic maintenance borrows directly from innate immunity. Less active or discordant synaptic terminals accumulate complement proteins C1q and C3 on their membranes. Nearby microglia expressing complement receptor 3 (CR3) recognize these molecular tags and selectively engulf the weakened terminal without harming adjacent high-activity neighbors.',
+      'High-activity synapses remain protected by localized "do not eat me" ligands such as CD47 interacting with microglial SIRP-alpha receptors. This balance between C3 opsonization and CD47 checkpoint protection preserves signal-to-noise fidelity during critical developmental windows as well as adult learning.',
+      'Dysregulation of this same pathway increasingly explains neurodevelopmental and neurodegenerative pathology. Excessive reactivation of complement-mediated pruning in adulthood correlates with early synapse loss in Alzheimer’s models—pointing toward targeted complement inhibitors rather than broad neuro-inflammation suppression.'
+    ],
+    citations: [
+      'Schafer DP et al. "Microglia sculpt postnatal neural circuits in an activity and complement-dependent manner." Neuron 74, 691–705 (2012).',
+      'Lehrman EK et al. "CD47 protects synapses from excess microglia-mediated pruning during development." Neuron 100, 120–134 (2018).'
+    ]
+  },
+  {
+    id: 'art-liquid-biopsy',
+    issue: 'ISSUE 03 · DIAGNOSTIC SCIENCE',
+    category: 'Medical Science',
+    title: 'Circulating Tumor DNA: Detecting Minimal Residual Disease Through Fragmentomics',
+    subtitle: 'Why DNA fragment length distributions and epigenetic end-motifs are multiplying the sensitivity of blood-based cancer surveillance.',
+    author: 'Mishita Maggo',
+    readTime: '6 MIN READ',
+    date: 'NOVEMBER 2026',
+    image: 'assets/images/science/microfluidic_biochip.jpg',
+    imageCaption: 'Silicon-and-glass microfluidic capture wafer engineered for low-volume plasma nucleic acid isolation.',
+    diagram: SCIENTIFIC_DIAGRAMS.ctdnaFragmentomics,
+    diagramCaption: 'FIG. 03: Modal fragment shift from ~167 bp healthy nucleosomal cfDNA to ~145 bp tumor-derived ctDNA.',
+    excerpt: 'Hunting for rare somatic point mutations in blood plasma hits a mathematical wall at very low tumor burdens. Analyzing the physical geometry and chromatin footprints of DNA fragments unlocks earlier detection.',
+    body: [
+      'When healthy and malignant cells undergo apoptosis, short fragments of genomic DNA shed into peripheral circulation as cell-free DNA (cfDNA). First-generation liquid biopsies focused almost exclusively on sequencing recurrent hotspot mutations—a difficult statistical needle-in-a-haystack when circulating tumor DNA (ctDNA) represents fewer than 1 in 10,000 molecules in early-stage disease.',
+      'Fragmentomics transforms the problem from counting rare variants to measuring physical chromatin organization across millions of fragments simultaneously. Because DNA wraps tightly around histone octamers inside healthy cells, apoptotic cleavage spares ~167 base-pair segments corresponding to intact mononucleosomes.',
+      'By contrast, tumor genomes exhibit altered nucleosome positioning, hypomethylation, and deregulated nuclease activity. Tumor-derived fragments skew noticeably shorter—peaking near 145 base pairs—and display distinct 5-prime end-motif sequence preferences dictated by DNASE1L3 expression levels.',
+      'Pairing shallow whole-genome fragmentomics with microfluidic digital partitioning allows clinical laboratories to monitor minimal residual disease post-surgery with greater negative predictive certainty, reducing unnecessary adjuvant toxicity while flagging molecular relapse months before radiographic imaging.'
+    ],
+    citations: [
+      'Cristiano S et al. "Genome-wide cell-free DNA fragmentation in patients with cancer." Nature 570, 385–389 (2019).',
+      'Lo YMD et al. "Epigenetics, fragmentomics, and topology of cell-free DNA in liquid biopsies." Science 372, eaaw3616 (2021).'
+    ]
+  },
+  {
+    id: 'art-cardiopulmonary-axis',
+    issue: 'ISSUE 04 · SYSTEMS PHYSIOLOGY',
+    category: 'Human Biology',
+    title: 'The Neuro-Vascular Alveolar Interface: Autonomic Control of Oxygen Exchange',
+    subtitle: 'Examining how vagal afferents, pulmonary capillary pressure, and endothelial mechanosensors synchronize ventilation with perfusion.',
+    author: 'Mishita Maggo',
+    readTime: '7 MIN READ',
     date: 'OCTOBER 2026',
-    issue: 'NOTE 01',
-    title: 'The Working Wardrobe: Tradition Looks Good on Workdays Too',
-    author: 'Mishita Maggo',
-    excerpt: 'For decades, our options were polarized between Western corporate suiting and heavily embroidered wedding wear. What do we wear on an ordinary Tuesday when we lead a team?',
-    content: `For decades, our options were polarized between Western corporate suiting and heavily embroidered festive wear. What do we wear on an ordinary Tuesday when we lead a company?
-    
-Indian craft traditions, including Bengal Kantha, Kutch geometric needlework, Odisha Pattachitra, and Andhra Kalamkari, possess immense narrative intelligence. When framed within tailored waistcoats and crisp silhouettes, they become everyday power pieces.
-
-The Indie Office Collection was born out of this conviction: heritage stitches tailored for modern ambition.`
+    image: 'assets/images/science/medical_illustration_anatomy.jpg',
+    imageCaption: 'Anatomical plate: cervical neuro-vascular innervation alongside terminal pulmonary alveolar capillary networks.',
+    diagram: null,
+    diagramCaption: null,
+    excerpt: 'Gas exchange across the 0.5-micron alveolar-capillary barrier is not passive diffusion alone—it depends on millisecond-scale autonomic coordination between cranial nerve afferents and microvascular tone.',
+    body: [
+      'Every minute at rest, roughly five liters of air meet five liters of deoxygenated venous blood across an alveolar surface area exceeding seventy square meters. This efficiency depends on dynamic ventilation-perfusion (V/Q) matching: redirecting blood away from poorly ventilated alveoli while preserving compliance across thin-walled capillary beds.',
+      'At the center of this coordination sits a dense neuro-vascular dialogue. Vagal sensory neurons innervating bronchial smooth muscle and alveolar septa express mechanically gated Piezo2 channels, reporting alveolar stretch directly to brainstem respiratory centers. Simultaneously, carotid body chemoreceptors monitor arterial oxygen partial pressure and hydrogen ion fluctuations.',
+      'Inside the capillary bed itself, pulmonary endothelial cells sense shear stress directly. Under localized alveolar hypoxia, unlike systemic vessels that dilate, pulmonary arterioles undergo hypoxic pulmonary vasoconstriction—a calcium- and redox-gated contraction that diverts blood toward better-oxygenated regions of the lung.',
+      'Understanding these endothelial and neural feedback loops bridges classic physiology with emerging cardiopulmonary therapeutics, illuminating why chronic autonomic dysregulation amplifies pulmonary hypertension and microvascular remodeling.'
+    ],
+    citations: [
+      'West JB. Respiratory Physiology: The Essentials. 10th Edition, Wolters Kluwer (2016).',
+      'Nonomura K et al. "Piezo2 senses airway stretch and mediates lung inflation-induced apnoea." Nature 541, 176–181 (2017).'
+    ]
   },
   {
-    id: 'journal-02',
+    id: 'art-assay-validation',
+    issue: 'ISSUE 05 · TRANSLATIONAL RESEARCH',
+    category: 'Health Research',
+    title: 'From Preclinical Hit to Phase III Evidence: Why 90% of Candidate Biologics Fail',
+    subtitle: 'Deconstructing the Valley of Death in biomedical translation: target validation gaps, surrogate endpoints, and reproducible assay design.',
+    author: 'Mishita Maggo',
+    readTime: '9 MIN READ',
+    date: 'OCTOBER 2026',
+    image: 'assets/images/science/genomics_pipette_detail.jpg',
+    imageCaption: 'Multi-well quantitative bioassay preparation requiring calibrated liquid handling and blinded replication.',
+    diagram: SCIENTIFIC_DIAGRAMS.trialAttrition,
+    diagramCaption: 'FIG. 05: Historical survival rates of clinical drug candidates progressing from IND-enabling preclinical validation to regulatory approval.',
+    excerpt: 'High-throughput screening generates thousands of promising molecular hits annually, yet fewer than one in ten candidates entering Phase I human trials earn regulatory approval. Evidence failure begins upstream.',
+    body: [
+      'Public headlines routinely celebrate preclinical breakthroughs in murine models as imminent cures, obscuring a stark statistical reality: across oncology, neurology, and metabolic medicine, roughly 90 percent of investigational molecules entering human clinical testing fail to reach clinical approval.',
+      'Phase II proof-of-concept trials remain the single largest bottleneck. When drugs fail for lack of efficacy rather than unexpected toxicity, root-cause audits repeatedly trace the failure back to weak target causality in humans. An engineered knockout mouse often fails to recapitulate decades of gradual human pathology, immune heterogeneity, and multi-organ compensation.',
+      'Modern translational pipelines are replacing intuition-driven target selection with human-first genetics and functional genomics. Candidates supported by causal human Mendelian randomization or genome-wide association signals carry more than double the likelihood of advancing from Phase I to approval compared with targets lacking genetic anchoring.',
+      'Equally decisive is rigor at the bench: pre-registered animal studies, automated liquid handling to eliminate operator bias in 96- and 384-well potency assays, and clear pharmacokinetic-pharmacodynamic modeling before the first human dose is administered.'
+    ],
+    citations: [
+      'Sun D, Gao W, Hu H, Zhou S. "Why 90% of clinical drug development fails and how to improve it?" Acta Pharmaceutica Sinica B 12(7), 3049–3062 (2022).',
+      'King EA, Davis JW, Degner JF. "Are drug targets with genetic support twice as likely to be approved?" PLOS Genetics 15(12), e1008489 (2019).'
+    ]
+  },
+  {
+    id: 'art-lnp-delivery',
+    issue: 'ISSUE 06 · DRUG DELIVERY',
+    category: 'Emerging Healthcare Technologies',
+    title: 'Ionizable Lipid Nanoparticles: Solving the Extrahepatic Delivery Bottleneck',
+    subtitle: 'Engineering charge-switching lipid chemistry to steer nucleic acid payloads safely past the liver to lung, spleen, and bone marrow.',
+    author: 'Mishita Maggo',
+    readTime: '7 MIN READ',
     date: 'SEPTEMBER 2026',
-    issue: 'NOTE 02',
-    title: 'On Lineage: Redefining Inheritance Through Design',
-    author: 'Mishita Maggo',
-    excerpt: 'When they told me the family line ends because I am an only daughter, I realized that names survive not through biology alone, but through what we build and what we leave behind.',
-    content: `Growing up as an only daughter in a North Indian family, you absorb the subconscious anxiety around the family name. The word lineage was spoken with a finality that never sat well with me.
-
-Why should a name depend on a son to carry forward? If a name represents values, discipline, and aesthetic integrity, then an enduring design house is the most lasting testament possible.
-
-Every piece that bears the MAGGO monogram carries that commitment forward.`
-  },
-  {
-    id: 'journal-03',
-    date: 'AUGUST 2026',
-    issue: 'NOTE 03',
-    title: 'The Rule of Restraint: Why We Removed the Sequins',
-    author: 'Mishita Maggo',
-    excerpt: 'When there are no sequins to hide flaws, every thread and seam must be flawless. That is the discipline we chose.',
-    content: `The global perception of Indian fashion has been confined to wedding pageantry: heavy brocades, thousands of crystals, and costumes reserved for ceremonies once a year.
-
-Yet the real soul of Indian craft lies in quiet intelligence: the breathability of handspun khadi, the gossamer drape of unbleached Chanderi silk, and the organic weight of hand-cast silver.
-
-We design for an ordinary Tuesday. For the woman leading an executive board meeting, curating a biennial, or boarding an early flight. Clothes that don't shout, but never go unnoticed.`
+    image: 'assets/images/science/microfluidic_biochip.jpg',
+    imageCaption: 'Microfluidic mixing architecture used to control lipid nanoparticle self-assembly and uniform hydrodynamic diameter.',
+    diagram: SCIENTIFIC_DIAGRAMS.lnpDelivery,
+    diagramCaption: 'FIG. 02: Ionizable headgroups transition from neutral in serum (pH 7.4) to positively charged in acidifying endosomes (pH 5.5).',
+    excerpt: 'Naked mRNA degrades in seconds inside human plasma. Ionizable lipid nanoparticles solved protection and endosomal escape—now chemists are tuning surface lipid tropism beyond hepatic uptake.',
+    body: [
+      'Every genetic medicine—whether mRNA vaccine, siRNA therapeutic, or CRISPR mRNA ribonucleoprotein—faces the same biophysics barrier: large, negatively charged nucleic acids cannot cross hydrophobic mammalian cell membranes unaided, and systemic RNases rapidly cleave unprotected strands.',
+      'Ionizable lipids overcame the central toxicity dilemma of earlier permanently cationic lipids. Tuned to an apparent pKa near 6.4, ionizable lipids carry virtually zero net charge while circulating through neutral bloodstream serum (pH 7.4), minimizing non-specific membrane lysis and inflammatory activation.',
+      'Once internalized into target cells via endocytosis, maturing endosomes pump protons inward, dropping internal pH below 5.8. The ionizable lipids protonate, acquiring positive charges that electrostatically disrupt the anionic endosomal membrane and release functional nucleic acid into the cytosol prior to lysosomal destruction.',
+      'Because standard LNPs adsorb apolipoprotein E (ApoE) in serum, they naturally home to liver hepatocytes via LDL receptors. Incorporating selective organ-targeting (SORT) lipids shifts surface charge and protein corona composition, redirecting genetic payloads selectively toward pulmonary endothelium, splenic T cells, or bone marrow progenitors.'
+    ],
+    citations: [
+      'Cullis PR, Hope MJ. "Lipid nanoparticle systems for enabling gene therapies." Molecular Therapy 25(7), 1467–1475 (2017).',
+      'Cheng Q et al. "Selective organ targeting (SORT) nanoparticles for tissue-specific mRNA delivery and CRISPR–Cas gene editing." Nature Nanotechnology 15, 313–320 (2020).'
+    ]
   }
 ];
 
+export const VISUAL_EXPLAINERS = [
+  {
+    id: 'diag-base-editing',
+    figureNumber: 'FIG. 01',
+    category: 'Mechanisms',
+    title: 'Canonical Cas9 vs. Nickase Base Editing',
+    subtitle: 'Comparing double-strand DNA cleavage against targeted single-nucleotide deamination.',
+    origin: 'Genomic Medicine · Vector Schematic',
+    svg: SCIENTIFIC_DIAGRAMS.baseEditing,
+    linkedArticleId: 'art-crispr-base-editing',
+    caption: 'Base editors fuse an engineered deaminase to a DNA nickase, converting C·G to T·A or A·T to G·C without severing both sugar-phosphate backbones.'
+  },
+  {
+    id: 'diag-lnp-delivery',
+    figureNumber: 'FIG. 02',
+    category: 'Delivery Systems',
+    title: 'pH-Triggered Endosomal Escape of LNPs',
+    subtitle: 'How ionizable lipids shield RNA in circulation and destabilize endosomes upon acidification.',
+    origin: 'Nanomedicine · Vector Schematic',
+    svg: SCIENTIFIC_DIAGRAMS.lnpDelivery,
+    linkedArticleId: 'art-lnp-delivery',
+    caption: 'Neutral charge at serum pH 7.4 preserves circulatory half-life; protonation at pH 5.5 drives bilayer fusion and cytoplasmic release.'
+  },
+  {
+    id: 'diag-ctdna-fragmentomics',
+    figureNumber: 'FIG. 03',
+    category: 'Diagnostics',
+    title: 'Cell-Free DNA Fragment Length Shift',
+    subtitle: 'Distinguishing healthy mononucleosomal cfDNA (~167 bp) from shorter tumor-derived fragments (~145 bp).',
+    origin: 'Diagnostic Science · Distribution Curve',
+    svg: SCIENTIFIC_DIAGRAMS.ctdnaFragmentomics,
+    linkedArticleId: 'art-liquid-biopsy',
+    caption: 'Altered chromatin accessibility and nuclease cleavage signatures allow early cancer detection independent of rare point mutations.'
+  },
+  {
+    id: 'diag-synaptic-microglia',
+    figureNumber: 'FIG. 04',
+    category: 'Cellular Biology',
+    title: 'Complement-Mediated Synaptic Pruning',
+    subtitle: 'How C1q/C3 immune opsonization and CD47 protective checkpoints shape cortical networks.',
+    origin: 'Neurobiology · Circuit Schematic',
+    svg: SCIENTIFIC_DIAGRAMS.synapticMicroglia,
+    linkedArticleId: 'art-neural-plasticity',
+    caption: 'Microglial CR3 receptors clear under-stimulated synapses tagged with complement proteins while sparing high-activity CD47+ terminals.'
+  },
+  {
+    id: 'diag-trial-attrition',
+    figureNumber: 'FIG. 05',
+    category: 'Research Methods',
+    title: 'Translational Clinical Trial Attrition Funnel',
+    subtitle: 'Empirical progression probabilities from IND-enabling preclinical validation to approval.',
+    origin: 'Health Research · Pipeline Data',
+    svg: SCIENTIFIC_DIAGRAMS.trialAttrition,
+    linkedArticleId: 'art-assay-validation',
+    caption: 'Human genetic target validation doubles downstream survival through Phase II and Phase III efficacy milestones.'
+  },
+  {
+    id: 'diag-neurovascular-plate',
+    figureNumber: 'PLATE 06',
+    category: 'Anatomy & Physiology',
+    title: 'Neuro-Vascular & Alveolar Capillary Interface',
+    subtitle: 'Anatomical cross-section of cervical autonomic pathways and pulmonary gas-exchange alveoli.',
+    origin: 'Systems Physiology · Medical Engraving',
+    image: 'assets/images/science/medical_illustration_anatomy.jpg',
+    linkedArticleId: 'art-cardiopulmonary-axis',
+    caption: 'Vagal sensory afferents and endothelial mechanosensors synchronize alveolar ventilation with pulmonary capillary perfusion.'
+  }
+];
 
+export const EDITORIAL_PILLARS = [
+  {
+    label: '01 · EVIDENTIARY RIGOR',
+    title: 'Primary Literature Over Hype',
+    summary: 'Every explanation is anchored in peer-reviewed studies, biological mechanisms, and transparent statistical uncertainty.'
+  },
+  {
+    label: '02 · VISUAL STORYTELLING',
+    title: 'Clean Diagrams & Technical Clarity',
+    summary: 'Complex biochemical cascades, diagnostic workflows, and cellular structures broken down into readable schematics.'
+  },
+  {
+    label: '03 · SCIENTIFIC CURIOSITY',
+    title: 'Independent Healthcare Education',
+    summary: 'Written for curious readers, students, and researchers—free from commercial clinic marketing or wellness trends.'
+  }
+];

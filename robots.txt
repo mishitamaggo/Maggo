@@ -1,7 +1,6 @@
-# robots.txt for MAGGO (https://maisonmaggo.com)
+# robots.txt for Mishita Maggo Biotechnology & Healthcare Education Publication
 User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://maisonmaggo.com/sitemap.xml
-
+Sitemap: https://mishitamaggo.github.io/Maggo/sitemap.xml
