@@ -212,7 +212,7 @@ function renderHome(container) {
           <div class="hero-copy">
             <span class="hero-pill">Biotechnology Graduate · M.Sc. Biotechnology Student</span>
             <h1>Mishita Maggo</h1>
-            <p class="lead">
+            <p>
               I am a Biotechnology graduate and current M.Sc. Biotechnology student exploring human biology, medical science, health research, and emerging healthcare technologies.
             </p>
             <p>
