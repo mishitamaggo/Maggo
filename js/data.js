@@ -189,6 +189,76 @@ export const SCIENTIFIC_DIAGRAMS = {
       <rect x="260" y="276" width="120" height="36" fill="#000000"/>
       <text x="320" y="299" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">APPROVED: ~8–10%</text>
     </svg>
+  `,
+
+  bispecificAntibody: `
+    <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bispecific T-cell engager bridging tumor antigen and CD3 receptor">
+      <rect width="640" height="340" fill="#FFFFFF"/>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 06 — BISPECIFIC IMMUNOLOGICAL SYNAPSE</text>
+      <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
+
+      <!-- Left: Effector T Cell -->
+      <circle cx="120" cy="180" r="68" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+      <circle cx="106" cy="175" r="24" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+      <text x="120" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">CYTOTOXIC T CELL</text>
+      <!-- CD3 Arm -->
+      <line x1="188" y1="180" x2="236" y2="180" stroke="#000000" stroke-width="2.5"/>
+      <rect x="228" y="168" width="22" height="24" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="210" y="158" font-family="monospace" font-size="9.5" fill="#000000">CD3ε</text>
+
+      <!-- Center: Bispecific Antibody Construct -->
+      <rect x="256" y="162" width="128" height="36" fill="#000000"/>
+      <text x="320" y="184" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#FFFFFF">BISPECIFIC IgG</text>
+      <text x="320" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#000000">Dual paratope bridging bypasses</text>
+      <text x="320" y="236" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#000000">MHC-I presentation loss.</text>
+
+      <!-- Right: Target Cell & Antigen -->
+      <line x1="384" y1="180" x2="452" y2="180" stroke="#000000" stroke-width="2.5"/>
+      <polygon points="390,170 404,180 390,190" fill="#000000"/>
+      <circle cx="520" cy="180" r="68" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="520" y="184" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#000000">TARGET ANTIGEN</text>
+      <text x="520" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">MALIGNANT CELL</text>
+    </svg>
+  `,
+
+  mendelianRandomization: `
+    <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mendelian Randomization causal inference diagram">
+      <rect width="640" height="340" fill="#FFFFFF"/>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 07 — GENETIC INSTRUMENT CAUSAL INFERENCE</text>
+      <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
+
+      <!-- Confounders (Top) -->
+      <rect x="284" y="64" width="210" height="44" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="389" y="83" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#000000">CONFOUNDERS (U)</text>
+      <text x="389" y="99" text-anchor="middle" font-family="monospace" font-size="9" fill="#000000">DIET · SOCIOECONOMIC · ENV</text>
+      <line x1="330" y1="108" x2="290" y2="176" stroke="#BDBDBD" stroke-width="1.25" stroke-dasharray="3 3"/>
+      <line x1="448" y1="108" x2="488" y2="176" stroke="#BDBDBD" stroke-width="1.25" stroke-dasharray="3 3"/>
+
+      <!-- Genetic Variant (Left) -->
+      <rect x="34" y="178" width="154" height="58" fill="#000000"/>
+      <text x="111" y="202" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#FFFFFF">GENETIC VARIANT (G)</text>
+      <text x="111" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#FFFFFF">Randomly assorted at birth</text>
+
+      <!-- Arrow G -> Exposure -->
+      <line x1="188" y1="207" x2="232" y2="207" stroke="#000000" stroke-width="2"/>
+      <polygon points="230,202 238,207 230,212" fill="#000000"/>
+
+      <!-- Biomarker Exposure (Center) -->
+      <rect x="240" y="178" width="150" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="315" y="202" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">BIOMARKER (X)</text>
+      <text x="315" y="220" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#000000">e.g. LDL / Lp(a)</text>
+
+      <!-- Arrow Exposure -> Outcome -->
+      <line x1="390" y1="207" x2="434" y2="207" stroke="#000000" stroke-width="2"/>
+      <polygon points="432,202 440,207 432,212" fill="#000000"/>
+
+      <!-- Disease Outcome (Right) -->
+      <rect x="442" y="178" width="164" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+      <text x="524" y="202" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#000000">DISEASE RISK (Y)</text>
+      <text x="524" y="220" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#000000">Causal effect test</text>
+
+      <text x="320" y="284" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">Exclusion restriction: G influences Y strictly via exposure X, bypassing reverse causation.</text>
+    </svg>
   `
 };
 
@@ -342,6 +412,56 @@ export const ARTICLES = [
       'Cullis PR, Hope MJ. "Lipid nanoparticle systems for enabling gene therapies." Molecular Therapy 25(7), 1467–1475 (2017).',
       'Cheng Q et al. "Selective organ targeting (SORT) nanoparticles for tissue-specific mRNA delivery and CRISPR–Cas gene editing." Nature Nanotechnology 15, 313–320 (2020).'
     ]
+  },
+  {
+    id: 'art-bispecific-antibodies',
+    issue: 'ISSUE 07 · IMMUNOTHERAPY',
+    category: 'Medical Science',
+    title: 'Bispecific Antibodies: Engineering Synthetic Immunological Synapses',
+    subtitle: 'How dual-binding immunoglobulin constructs bridge cytotoxic T cells directly to tumor surface antigens independently of MHC-I presentation.',
+    author: 'Mishita Maggo',
+    readTime: '7 MIN READ',
+    date: 'SEPTEMBER 2026',
+    image: 'assets/images/science/genomics_pipette_detail.jpg',
+    imageCaption: 'Precision titration of bispecific antibody dilutions across a 96-well cellular cytotoxicity assay.',
+    diagram: SCIENTIFIC_DIAGRAMS.bispecificAntibody,
+    diagramCaption: 'FIG. 06: Dual paratope bridging physically anchors CD3ε on T lymphocytes to malignant target antigens.',
+    excerpt: 'Tumors routinely evade cytotoxic T cells by hiding peptide antigens from MHC class I presentation. Bispecific T-cell engagers bypass that escape hatch chemically.',
+    body: [
+      'Conventional monoclonal antibodies recognize a single molecular epitope with both identical binding arms. While effective at flagging surface proteins or blocking growth signals, single-specificity antibodies cannot recruit circulating cytotoxic T cells unless natural major histocompatibility complex (MHC) recognition remains intact.',
+      'Many solid and hematologic malignancies escape immune clearance precisely by downregulating MHC class I expression. Bispecific antibodies circumvent that resistance mechanism by carrying two distinct antigen-binding fragments engineered into one molecular scaffold: one arm binds a tumor-associated surface marker such as CD19, BCMA, or DLL3, while the opposing arm binds CD3 on polyclonal T cells.',
+      'Forced physical proximity triggers formation of a synthetic immunological synapse. T lymphocytes release perforin and granzyme B directly across the contact zone—eliminating antigen-positive malignant cells regardless of antigen-presentation defects.',
+      'Ongoing clinical engineering concentrates on affinity tuning the CD3 arm and adding masking peptides cleaved strictly inside tumor microenvironments, widening the therapeutic window against cytokine release syndrome.'
+    ],
+    citations: [
+      'Labrijn AF et al. "Bispecific antibodies: a mechanistic review of the pipeline." Nature Reviews Drug Discovery 18, 585–608 (2019).',
+      'Goebeler ME, Bargou RC. "T cell-engaging therapies — BiTEs and beyond." Nature Reviews Clinical Oncology 17, 418–434 (2020).'
+    ]
+  },
+  {
+    id: 'art-mendelian-randomization',
+    issue: 'ISSUE 08 · EPIDEMIOLOGIC METHODS',
+    category: 'Health Research',
+    title: 'Mendelian Randomization: Separating Biological Causality from Correlation',
+    subtitle: 'Using natural genetic assortment at conception as instrumental variables to test whether a blood biomarker truly drives disease.',
+    author: 'Mishita Maggo',
+    readTime: '8 MIN READ',
+    date: 'AUGUST 2026',
+    image: 'assets/images/science/hero_biotech_lab.jpg',
+    imageCaption: 'Genotyping and cohort bio-banking workflow supporting genome-wide instrumental variable analyses.',
+    diagram: SCIENTIFIC_DIAGRAMS.mendelianRandomization,
+    diagramCaption: 'FIG. 07: Genetic alleles inherited randomly at meiosis avoid lifestyle confounding and reverse causation bias.',
+    excerpt: 'Observational nutrition and biomarker cohorts repeatedly misidentify bystanders as disease causes. Mendelian randomization exploits genetic inheritance to audit causality before running costly trials.',
+    body: [
+      'In classical observational epidemiology, elevated blood biomarkers often correlate tightly with heart disease, metabolic syndrome, or neurodegeneration. Yet raising HDL cholesterol pharmacologically failed repeatedly in randomized Phase III outcomes trials—proving correlation had masked complex reverse causation and lifestyle confounding.',
+      'Mendelian randomization resolves this limitation by treating genetic variants robustly linked to a biomarker (such as alleles lowering LDL cholesterol or Lipoprotein(a)) as natural randomized instruments. Because alleles are assigned independently during meiosis prior to postnatal environmental exposures, carriers and non-carriers mirror two arms of a lifelong randomized trial.',
+      'Applying two-sample Mendelian randomization alongside biobank multi-omics allows researchers to prioritize causal drug targets while discarding deceptive secondary markers early in target discovery.',
+      'Valid inference still relies on strict statistical checks against horizontal pleiotropy—ensuring a genetic variant affects disease risk strictly through the studied biological pathway rather than parallel cellular mechanisms.'
+    ],
+    citations: [
+      'Davey Smith G, Ebrahim S. "‘Mendelian randomization’: can genetic epidemiology contribute to understanding environmental determinants of disease?" International Journal of Epidemiology 32(1), 1–22 (2003).',
+      'Sanderson E et al. "Mendelian randomization." Nature Reviews Methods Primers 2, 6 (2022).'
+    ]
   }
 ];
 
@@ -349,6 +469,7 @@ export const VISUAL_EXPLAINERS = [
   {
     id: 'diag-base-editing',
     figureNumber: 'FIG. 01',
+    discipline: 'Emerging Healthcare Technologies',
     category: 'Mechanisms',
     title: 'Canonical Cas9 vs. Nickase Base Editing',
     subtitle: 'Comparing double-strand DNA cleavage against targeted single-nucleotide deamination.',
@@ -360,6 +481,7 @@ export const VISUAL_EXPLAINERS = [
   {
     id: 'diag-lnp-delivery',
     figureNumber: 'FIG. 02',
+    discipline: 'Emerging Healthcare Technologies',
     category: 'Delivery Systems',
     title: 'pH-Triggered Endosomal Escape of LNPs',
     subtitle: 'How ionizable lipids shield RNA in circulation and destabilize endosomes upon acidification.',
@@ -371,6 +493,7 @@ export const VISUAL_EXPLAINERS = [
   {
     id: 'diag-ctdna-fragmentomics',
     figureNumber: 'FIG. 03',
+    discipline: 'Medical Science',
     category: 'Diagnostics',
     title: 'Cell-Free DNA Fragment Length Shift',
     subtitle: 'Distinguishing healthy mononucleosomal cfDNA (~167 bp) from shorter tumor-derived fragments (~145 bp).',
@@ -382,6 +505,7 @@ export const VISUAL_EXPLAINERS = [
   {
     id: 'diag-synaptic-microglia',
     figureNumber: 'FIG. 04',
+    discipline: 'Human Biology',
     category: 'Cellular Biology',
     title: 'Complement-Mediated Synaptic Pruning',
     subtitle: 'How C1q/C3 immune opsonization and CD47 protective checkpoints shape cortical networks.',
@@ -393,6 +517,7 @@ export const VISUAL_EXPLAINERS = [
   {
     id: 'diag-trial-attrition',
     figureNumber: 'FIG. 05',
+    discipline: 'Health Research',
     category: 'Research Methods',
     title: 'Translational Clinical Trial Attrition Funnel',
     subtitle: 'Empirical progression probabilities from IND-enabling preclinical validation to approval.',
@@ -404,13 +529,38 @@ export const VISUAL_EXPLAINERS = [
   {
     id: 'diag-neurovascular-plate',
     figureNumber: 'PLATE 06',
+    discipline: 'Human Biology',
     category: 'Anatomy & Physiology',
     title: 'Neuro-Vascular & Alveolar Capillary Interface',
     subtitle: 'Anatomical cross-section of cervical autonomic pathways and pulmonary gas-exchange alveoli.',
-    origin: 'Systems Physiology · Medical Engraving',
+    origin: 'Systems Physiology · Medical Plate',
     image: 'assets/images/science/medical_illustration_anatomy.jpg',
     linkedArticleId: 'art-cardiopulmonary-axis',
     caption: 'Vagal sensory afferents and endothelial mechanosensors synchronize alveolar ventilation with pulmonary capillary perfusion.'
+  },
+  {
+    id: 'diag-bispecific-antibody',
+    figureNumber: 'FIG. 06',
+    discipline: 'Medical Science',
+    category: 'Immunotherapy',
+    title: 'Bispecific T-Cell Synaptic Bridging',
+    subtitle: 'Engineering dual-paratope constructs connecting CD3ε T cells with tumor surface markers.',
+    origin: 'Molecular Medicine · Construct Schematic',
+    svg: SCIENTIFIC_DIAGRAMS.bispecificAntibody,
+    linkedArticleId: 'art-bispecific-antibodies',
+    caption: 'Bispecific constructs enforce effector synapse assembly independently of MHC-I presentation.'
+  },
+  {
+    id: 'diag-mendelian-randomization',
+    figureNumber: 'FIG. 07',
+    discipline: 'Health Research',
+    category: 'Causal Methods',
+    title: 'Mendelian Randomization Causal Model',
+    subtitle: 'Auditing biomarker causality via natural allele randomization at conception.',
+    origin: 'Genetic Epidemiology · Causal Graph',
+    svg: SCIENTIFIC_DIAGRAMS.mendelianRandomization,
+    linkedArticleId: 'art-mendelian-randomization',
+    caption: 'Random inheritance avoids reverse causation and social-behavioral confounding common in cohort correlations.'
   }
 ];
 

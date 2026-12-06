@@ -226,8 +226,8 @@ p.lead {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 76px;
-  gap: 2rem;
+  height: 74px;
+  gap: 1.5rem;
 }
 
 .brand-wordmark {
@@ -275,15 +275,16 @@ p.lead {
 .site-nav-links {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: clamp(1rem, 2vw, 1.85rem);
 }
 
 .site-nav-links .nav-link {
   font-family: var(--font-sans);
-  font-size: 0.9rem;
+  font-size: 0.86rem;
   font-weight: 500;
   color: var(--color-black);
   padding: 0.35rem 0;
+  white-space: nowrap;
   position: relative;
 }
 
@@ -334,7 +335,7 @@ p.lead {
   display: none !important;
 }
 
-@media (max-width: 920px) {
+@media (max-width: 1080px) {
   .site-nav-links,
   .navbar-cta {
     display: none;

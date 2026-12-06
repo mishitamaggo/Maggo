@@ -6,39 +6,30 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://mishitamaggo.github.io/Maggo/assets/images/science/hero_biotech_lab.jpg</image:loc>
-      <image:title>Mishita Maggo Biotechnology Research Platform</image:title>
-      <image:caption>Biotechnology microscope and microfluidic slides on bench</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://mishitamaggo.github.io/Maggo/articles</loc>
+    <loc>https://mishitamaggo.github.io/Maggo/human-biology</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://mishitamaggo.github.io/Maggo/assets/images/science/cellular_microscopy.jpg</image:loc>
-      <image:title>Research Articles · Human Biology &amp; Medical Science</image:title>
-      <image:caption>Fluorescence microscopy cellular and dendritic network micrography</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://mishitamaggo.github.io/Maggo/visuals</loc>
+    <loc>https://mishitamaggo.github.io/Maggo/medical-science</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://mishitamaggo.github.io/Maggo/assets/images/science/medical_illustration_anatomy.jpg</image:loc>
-      <image:title>Scientific Diagrams &amp; Medical Illustrations</image:title>
-      <image:caption>Neuro-vascular and pulmonary alveolar anatomical illustration</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://mishitamaggo.github.io/Maggo/about</loc>
+    <loc>https://mishitamaggo.github.io/Maggo/health-research</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mishitamaggo.github.io/Maggo/emerging-healthcare-technologies</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mishitamaggo.github.io/Maggo/contact</loc>
