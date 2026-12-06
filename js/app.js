@@ -210,39 +210,39 @@ function renderHome(container) {
       <div class="container">
         <div class="hero-grid">
           <div class="hero-copy">
-            <span class="hero-pill">Biotechnology-Led Healthcare Education</span>
+            <span class="hero-pill">Biotechnology Graduate · M.Sc. Biotechnology Student</span>
             <h1>Mishita Maggo</h1>
             <p class="lead">
-              Mishita Maggo is a biotechnology-led healthcare education platform exploring human biology, health research, medical science, and emerging healthcare technologies.
+              I am a Biotechnology graduate and current M.Sc. Biotechnology student exploring human biology, medical science, health research, and emerging healthcare technologies.
             </p>
             <p>
-              Through research-based articles and visual storytelling, the platform makes complex scientific ideas easier to understand. Its focus is on evidence, curiosity, and clear explanations of the science shaping human health.
+              I created this biotechnology-led healthcare education platform to make complex scientific ideas easier to understand through research-based articles and visual storytelling—grounded in evidence, curiosity, and clear explanations of the science shaping human health.
             </p>
             <div class="hero-actions">
-              <a href="/human-biology" class="btn-primary">Start Exploring Science →</a>
-              <a href="/contact" class="btn-secondary">Contact Editorial</a>
+              <a href="/human-biology" class="btn-primary">Explore Research →</a>
+              <a href="/contact" class="btn-secondary">Get in Touch</a>
             </div>
             <div class="hero-metrics">
               <div class="hero-metric-item">
-                <strong>Evidence</strong>
-                <span>Rooted in peer-reviewed studies</span>
+                <strong>Biotechnology Graduate</strong>
+                <span>Foundational life sciences training</span>
               </div>
               <div class="hero-metric-item">
-                <strong>Curiosity</strong>
-                <span>Mechanism-first inquiry</span>
+                <strong>M.Sc. Biotechnology</strong>
+                <span>Postgraduate student &amp; researcher</span>
               </div>
               <div class="hero-metric-item">
-                <strong>Clarity</strong>
+                <strong>Evidence &amp; Clarity</strong>
                 <span>Visual diagrams &amp; plain prose</span>
               </div>
             </div>
           </div>
 
           <div class="hero-media-card">
-            <img src="assets/images/founder_mishita.jpg" alt="Mishita Maggo · Founder &amp; Science Editor" style="aspect-ratio: 4 / 5; object-position: top center;" loading="eager">
+            <img src="assets/images/founder_mishita.jpg" alt="Mishita Maggo · Biotechnology Graduate and M.Sc. Biotechnology Student" style="aspect-ratio: 4 / 5; object-position: top center;" loading="eager">
             <div class="hero-media-caption">
-              <span><strong>Mishita Maggo</strong> · Founder &amp; Science Editor</span>
-              <a href="/contact" style="text-decoration: underline; font-weight: 600;">Editorial Desk →</a>
+              <span><strong>Mishita Maggo</strong> · M.Sc. Biotechnology Student</span>
+              <a href="/contact" style="text-decoration: underline; font-weight: 600;">Contact →</a>
             </div>
           </div>
         </div>
