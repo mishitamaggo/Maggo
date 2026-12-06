@@ -5,7 +5,7 @@ export const SCIENTIFIC_DIAGRAMS = {
   baseEditing: `
     <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram comparing CRISPR Double-Strand Break with Base Editing">
       <rect width="640" height="340" fill="#FFFFFF"/>
-      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 01 — PROGRAMMABLE NUCLEOTIDE CONVERSION</text>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 01 · PROGRAMMABLE NUCLEOTIDE CONVERSION</text>
       <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
       <!-- Left Panel: Canonical CRISPR-Cas9 -->
@@ -52,7 +52,7 @@ export const SCIENTIFIC_DIAGRAMS = {
   lnpDelivery: `
     <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of Lipid Nanoparticle Endosomal Escape">
       <rect width="640" height="340" fill="#FFFFFF"/>
-      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 02 — IONIZABLE LNP ENDOSOMAL ESCAPE</text>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 02 · IONIZABLE LNP ENDOSOMAL ESCAPE</text>
       <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
       <!-- Step 1: Neutral pH Bloodstream -->
@@ -97,7 +97,7 @@ export const SCIENTIFIC_DIAGRAMS = {
   ctdnaFragmentomics: `
     <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cell-free DNA fragmentomics size distribution graph">
       <rect width="640" height="340" fill="#FFFFFF"/>
-      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 03 — CELL-FREE DNA FRAGMENTOMICS SIGNATURE</text>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 03 · CELL-FREE DNA FRAGMENTOMICS SIGNATURE</text>
       <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
       <!-- Axes -->
@@ -132,7 +132,7 @@ export const SCIENTIFIC_DIAGRAMS = {
   synapticMicroglia: `
     <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Complement-mediated synaptic pruning by microglia">
       <rect width="640" height="340" fill="#FFFFFF"/>
-      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 04 — COMPLEMENT-TAGGED SYNAPTIC PRUNING</text>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 04 · COMPLEMENT-TAGGED SYNAPTIC PRUNING</text>
       <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
       <!-- Strong Synapse -->
@@ -166,7 +166,7 @@ export const SCIENTIFIC_DIAGRAMS = {
   trialAttrition: `
     <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biologic Drug Development Attrition Funnel">
       <rect width="640" height="340" fill="#FFFFFF"/>
-      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 05 — TRANSLATIONAL EVIDENCE PIPELINE</text>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 05 · TRANSLATIONAL EVIDENCE PIPELINE</text>
       <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
       <!-- Bars representing survival rate across phases -->
@@ -194,7 +194,7 @@ export const SCIENTIFIC_DIAGRAMS = {
   bispecificAntibody: `
     <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bispecific T-cell engager bridging tumor antigen and CD3 receptor">
       <rect width="640" height="340" fill="#FFFFFF"/>
-      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 06 — BISPECIFIC IMMUNOLOGICAL SYNAPSE</text>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 06 · BISPECIFIC IMMUNOLOGICAL SYNAPSE</text>
       <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
       <!-- Left: Effector T Cell -->
@@ -224,7 +224,7 @@ export const SCIENTIFIC_DIAGRAMS = {
   mendelianRandomization: `
     <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mendelian Randomization causal inference diagram">
       <rect width="640" height="340" fill="#FFFFFF"/>
-      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 07 — GENETIC INSTRUMENT CAUSAL INFERENCE</text>
+      <text x="24" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">FIG. 07 · GENETIC INSTRUMENT CAUSAL INFERENCE</text>
       <line x1="24" y1="42" x2="616" y2="42" stroke="#BDBDBD" stroke-width="1"/>
 
       <!-- Confounders (Top) -->
@@ -276,12 +276,12 @@ export const ARTICLES = [
     imageCaption: 'Optical bench and microfluidic slides prepared for single-cell genotyping analysis.',
     diagram: SCIENTIFIC_DIAGRAMS.baseEditing,
     diagramCaption: 'FIG. 01: Structural comparison between canonical Cas9 double-strand cleavage and targeted deaminase base editing.',
-    excerpt: 'Traditional gene editing relies on breaking both DNA backbones and hoping cellular repair pathways fix the gap cleanly. Base and prime editors bypass double-strand breaks altogether—rewriting point mutations chemically.',
+    excerpt: 'Traditional gene editing relies on breaking both DNA backbones and hoping cellular repair pathways fix the gap cleanly. Base and prime editors bypass double-strand breaks altogether by rewriting point mutations chemically.',
     body: [
-      'Most severe inherited genetic conditions arise not from large chromosomal rearrangements, but from single-nucleotide point mutations—a lone guanine where an adenine belongs, or a cytosine converted to thymine. Early CRISPR-Cas9 systems solved the targeting problem brilliantly, yet their reliance on creating double-strand DNA breaks (DSBs) carried biological risk: unwanted insertions, deletions, chromosomal translocations, and activation of p53 stress responses.',
-      'Base editing shifts the biochemical strategy from molecular scissors to molecular pencils. By disabling one of the two catalytic nuclease domains of Cas9—converting it into a DNA "nickase"—and fusing it to a single-stranded DNA deaminase enzyme, researchers can chemically convert one DNA base directly into another within a narrow editing window (typically nucleotides 4 through 8 along the protospacer).',
+      'Most severe inherited genetic conditions arise not from large chromosomal rearrangements, but from single-nucleotide point mutations (for instance, a lone guanine where an adenine belongs, or a cytosine converted to thymine). Early CRISPR-Cas9 systems solved the targeting problem brilliantly, yet their reliance on creating double-strand DNA breaks (DSBs) carried biological risk: unwanted insertions, deletions, chromosomal translocations, and activation of p53 stress responses.',
+      'Base editing shifts the biochemical strategy from molecular scissors to molecular pencils. By disabling one of the two catalytic nuclease domains of Cas9 (converting it into a DNA "nickase") and fusing it to a single-stranded DNA deaminase enzyme, researchers can chemically convert one DNA base directly into another within a narrow editing window (typically nucleotides 4 through 8 along the protospacer).',
       'Recent clinical readouts in hereditary transthyretin amyloidosis, sickle cell disease, and heterozygous familial hypercholesterolemia demonstrate why reduced genomic collateral matters. Instead of disrupting an entire gene locus to compensate for a defective pathway, ex vivo and in vivo base editors restore the native physiological reading frame without fracturing chromosomal architecture.',
-      'Remaining translational hurdles center on bystander editing—when multiple identical bases sit inside the catalytic window—and delivery specificity beyond hepatocytes. Next-generation engineered deaminases with narrowed active pockets, paired with extrahepatic lipid nanoparticles, represent the defining engineering frontier of translational genomics.'
+      'Remaining translational hurdles center on bystander editing (when multiple identical bases sit inside the catalytic window) and delivery specificity beyond hepatocytes. Next-generation engineered deaminases with narrowed active pockets, paired with extrahepatic lipid nanoparticles, represent the defining engineering frontier of translational genomics.'
     ],
     citations: [
       'Komor AC et al. "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage." Nature 533, 420–424 (2016).',
@@ -301,12 +301,12 @@ export const ARTICLES = [
     imageCaption: 'Fluorescence microscopy cellular micrography illustrating branching dendritic processes and synaptic spines.',
     diagram: SCIENTIFIC_DIAGRAMS.synapticMicroglia,
     diagramCaption: 'FIG. 04: Complement C1q/C3 opsonization tags under-stimulated synaptic terminals for CR3-mediated microglial pruning.',
-    excerpt: 'Long viewed solely as defensive housekeepers of the central nervous system, microglia act as precision sculptors—selectively eliminating redundant synapses through classical immune complement tags.',
+    excerpt: 'Long viewed solely as defensive housekeepers of the central nervous system, microglia act as precision sculptors that selectively eliminate redundant synapses through classical immune complement tags.',
     body: [
       'Neuroscience spent much of the twentieth century treating glial cells as metabolic glue while assigning memory consolidation exclusively to electrical firing between neurons. Two-photon live imaging over the past decade overturned that hierarchy: microglial processes physically palpate individual dendritic spines in real time, sampling biochemical activity across cortical networks.',
       'Crucially, synaptic maintenance borrows directly from innate immunity. Less active or discordant synaptic terminals accumulate complement proteins C1q and C3 on their membranes. Nearby microglia expressing complement receptor 3 (CR3) recognize these molecular tags and selectively engulf the weakened terminal without harming adjacent high-activity neighbors.',
       'High-activity synapses remain protected by localized "do not eat me" ligands such as CD47 interacting with microglial SIRP-alpha receptors. This balance between C3 opsonization and CD47 checkpoint protection preserves signal-to-noise fidelity during critical developmental windows as well as adult learning.',
-      'Dysregulation of this same pathway increasingly explains neurodevelopmental and neurodegenerative pathology. Excessive reactivation of complement-mediated pruning in adulthood correlates with early synapse loss in Alzheimer’s models—pointing toward targeted complement inhibitors rather than broad neuro-inflammation suppression.'
+      'Dysregulation of this same pathway increasingly explains neurodevelopmental and neurodegenerative pathology. Excessive reactivation of complement-mediated pruning in adulthood correlates with early synapse loss in Alzheimer’s models, pointing toward targeted complement inhibitors rather than broad neuro-inflammation suppression.'
     ],
     citations: [
       'Schafer DP et al. "Microglia sculpt postnatal neural circuits in an activity and complement-dependent manner." Neuron 74, 691–705 (2012).',
@@ -328,9 +328,9 @@ export const ARTICLES = [
     diagramCaption: 'FIG. 03: Modal fragment shift from ~167 bp healthy nucleosomal cfDNA to ~145 bp tumor-derived ctDNA.',
     excerpt: 'Hunting for rare somatic point mutations in blood plasma hits a mathematical wall at very low tumor burdens. Analyzing the physical geometry and chromatin footprints of DNA fragments unlocks earlier detection.',
     body: [
-      'When healthy and malignant cells undergo apoptosis, short fragments of genomic DNA shed into peripheral circulation as cell-free DNA (cfDNA). First-generation liquid biopsies focused almost exclusively on sequencing recurrent hotspot mutations—a difficult statistical needle-in-a-haystack when circulating tumor DNA (ctDNA) represents fewer than 1 in 10,000 molecules in early-stage disease.',
+      'When healthy and malignant cells undergo apoptosis, short fragments of genomic DNA shed into peripheral circulation as cell-free DNA (cfDNA). First-generation liquid biopsies focused almost exclusively on sequencing recurrent hotspot mutations, creating a difficult statistical needle-in-a-haystack when circulating tumor DNA (ctDNA) represents fewer than 1 in 10,000 molecules in early-stage disease.',
       'Fragmentomics transforms the problem from counting rare variants to measuring physical chromatin organization across millions of fragments simultaneously. Because DNA wraps tightly around histone octamers inside healthy cells, apoptotic cleavage spares ~167 base-pair segments corresponding to intact mononucleosomes.',
-      'By contrast, tumor genomes exhibit altered nucleosome positioning, hypomethylation, and deregulated nuclease activity. Tumor-derived fragments skew noticeably shorter—peaking near 145 base pairs—and display distinct 5-prime end-motif sequence preferences dictated by DNASE1L3 expression levels.',
+      'By contrast, tumor genomes exhibit altered nucleosome positioning, hypomethylation, and deregulated nuclease activity. Tumor-derived fragments skew noticeably shorter, peaking near 145 base pairs, and display distinct 5-prime end-motif sequence preferences dictated by DNASE1L3 expression levels.',
       'Pairing shallow whole-genome fragmentomics with microfluidic digital partitioning allows clinical laboratories to monitor minimal residual disease post-surgery with greater negative predictive certainty, reducing unnecessary adjuvant toxicity while flagging molecular relapse months before radiographic imaging.'
     ],
     citations: [
@@ -351,11 +351,11 @@ export const ARTICLES = [
     imageCaption: 'Anatomical plate: cervical neuro-vascular innervation alongside terminal pulmonary alveolar capillary networks.',
     diagram: null,
     diagramCaption: null,
-    excerpt: 'Gas exchange across the 0.5-micron alveolar-capillary barrier is not passive diffusion alone—it depends on millisecond-scale autonomic coordination between cranial nerve afferents and microvascular tone.',
+    excerpt: 'Gas exchange across the 0.5-micron alveolar-capillary barrier is not passive diffusion alone; it depends on millisecond-scale autonomic coordination between cranial nerve afferents and microvascular tone.',
     body: [
       'Every minute at rest, roughly five liters of air meet five liters of deoxygenated venous blood across an alveolar surface area exceeding seventy square meters. This efficiency depends on dynamic ventilation-perfusion (V/Q) matching: redirecting blood away from poorly ventilated alveoli while preserving compliance across thin-walled capillary beds.',
       'At the center of this coordination sits a dense neuro-vascular dialogue. Vagal sensory neurons innervating bronchial smooth muscle and alveolar septa express mechanically gated Piezo2 channels, reporting alveolar stretch directly to brainstem respiratory centers. Simultaneously, carotid body chemoreceptors monitor arterial oxygen partial pressure and hydrogen ion fluctuations.',
-      'Inside the capillary bed itself, pulmonary endothelial cells sense shear stress directly. Under localized alveolar hypoxia, unlike systemic vessels that dilate, pulmonary arterioles undergo hypoxic pulmonary vasoconstriction—a calcium- and redox-gated contraction that diverts blood toward better-oxygenated regions of the lung.',
+      'Inside the capillary bed itself, pulmonary endothelial cells sense shear stress directly. Under localized alveolar hypoxia, unlike systemic vessels that dilate, pulmonary arterioles undergo hypoxic pulmonary vasoconstriction, a calcium- and redox-gated contraction that diverts blood toward better-oxygenated regions of the lung.',
       'Understanding these endothelial and neural feedback loops bridges classic physiology with emerging cardiopulmonary therapeutics, illuminating why chronic autonomic dysregulation amplifies pulmonary hypertension and microvascular remodeling.'
     ],
     citations: [
@@ -401,9 +401,9 @@ export const ARTICLES = [
     imageCaption: 'Microfluidic mixing architecture used to control lipid nanoparticle self-assembly and uniform hydrodynamic diameter.',
     diagram: SCIENTIFIC_DIAGRAMS.lnpDelivery,
     diagramCaption: 'FIG. 02: Ionizable headgroups transition from neutral in serum (pH 7.4) to positively charged in acidifying endosomes (pH 5.5).',
-    excerpt: 'Naked mRNA degrades in seconds inside human plasma. Ionizable lipid nanoparticles solved protection and endosomal escape—now chemists are tuning surface lipid tropism beyond hepatic uptake.',
+    excerpt: 'Naked mRNA degrades in seconds inside human plasma. Ionizable lipid nanoparticles solved protection and endosomal escape, and now chemists are tuning surface lipid tropism beyond hepatic uptake.',
     body: [
-      'Every genetic medicine—whether mRNA vaccine, siRNA therapeutic, or CRISPR mRNA ribonucleoprotein—faces the same biophysics barrier: large, negatively charged nucleic acids cannot cross hydrophobic mammalian cell membranes unaided, and systemic RNases rapidly cleave unprotected strands.',
+      'Every genetic medicine, whether mRNA vaccine, siRNA therapeutic, or CRISPR mRNA ribonucleoprotein, faces the same biophysics barrier: large, negatively charged nucleic acids cannot cross hydrophobic mammalian cell membranes unaided, and systemic RNases rapidly cleave unprotected strands.',
       'Ionizable lipids overcame the central toxicity dilemma of earlier permanently cationic lipids. Tuned to an apparent pKa near 6.4, ionizable lipids carry virtually zero net charge while circulating through neutral bloodstream serum (pH 7.4), minimizing non-specific membrane lysis and inflammatory activation.',
       'Once internalized into target cells via endocytosis, maturing endosomes pump protons inward, dropping internal pH below 5.8. The ionizable lipids protonate, acquiring positive charges that electrostatically disrupt the anionic endosomal membrane and release functional nucleic acid into the cytosol prior to lysosomal destruction.',
       'Because standard LNPs adsorb apolipoprotein E (ApoE) in serum, they naturally home to liver hepatocytes via LDL receptors. Incorporating selective organ-targeting (SORT) lipids shifts surface charge and protein corona composition, redirecting genetic payloads selectively toward pulmonary endothelium, splenic T cells, or bone marrow progenitors.'
@@ -430,12 +430,12 @@ export const ARTICLES = [
     body: [
       'Conventional monoclonal antibodies recognize a single molecular epitope with both identical binding arms. While effective at flagging surface proteins or blocking growth signals, single-specificity antibodies cannot recruit circulating cytotoxic T cells unless natural major histocompatibility complex (MHC) recognition remains intact.',
       'Many solid and hematologic malignancies escape immune clearance precisely by downregulating MHC class I expression. Bispecific antibodies circumvent that resistance mechanism by carrying two distinct antigen-binding fragments engineered into one molecular scaffold: one arm binds a tumor-associated surface marker such as CD19, BCMA, or DLL3, while the opposing arm binds CD3 on polyclonal T cells.',
-      'Forced physical proximity triggers formation of a synthetic immunological synapse. T lymphocytes release perforin and granzyme B directly across the contact zone—eliminating antigen-positive malignant cells regardless of antigen-presentation defects.',
+      'Forced physical proximity triggers formation of a synthetic immunological synapse. T lymphocytes release perforin and granzyme B directly across the contact zone, eliminating antigen-positive malignant cells regardless of antigen-presentation defects.',
       'Ongoing clinical engineering concentrates on affinity tuning the CD3 arm and adding masking peptides cleaved strictly inside tumor microenvironments, widening the therapeutic window against cytokine release syndrome.'
     ],
     citations: [
       'Labrijn AF et al. "Bispecific antibodies: a mechanistic review of the pipeline." Nature Reviews Drug Discovery 18, 585–608 (2019).',
-      'Goebeler ME, Bargou RC. "T cell-engaging therapies — BiTEs and beyond." Nature Reviews Clinical Oncology 17, 418–434 (2020).'
+      'Goebeler ME, Bargou RC. "T cell-engaging therapies: BiTEs and beyond." Nature Reviews Clinical Oncology 17, 418–434 (2020).'
     ]
   },
   {
@@ -453,10 +453,10 @@ export const ARTICLES = [
     diagramCaption: 'FIG. 07: Genetic alleles inherited randomly at meiosis avoid lifestyle confounding and reverse causation bias.',
     excerpt: 'Observational nutrition and biomarker cohorts repeatedly misidentify bystanders as disease causes. Mendelian randomization exploits genetic inheritance to audit causality before running costly trials.',
     body: [
-      'In classical observational epidemiology, elevated blood biomarkers often correlate tightly with heart disease, metabolic syndrome, or neurodegeneration. Yet raising HDL cholesterol pharmacologically failed repeatedly in randomized Phase III outcomes trials—proving correlation had masked complex reverse causation and lifestyle confounding.',
+      'In classical observational epidemiology, elevated blood biomarkers often correlate tightly with heart disease, metabolic syndrome, or neurodegeneration. Yet raising HDL cholesterol pharmacologically failed repeatedly in randomized Phase III outcomes trials, proving correlation had masked complex reverse causation and lifestyle confounding.',
       'Mendelian randomization resolves this limitation by treating genetic variants robustly linked to a biomarker (such as alleles lowering LDL cholesterol or Lipoprotein(a)) as natural randomized instruments. Because alleles are assigned independently during meiosis prior to postnatal environmental exposures, carriers and non-carriers mirror two arms of a lifelong randomized trial.',
       'Applying two-sample Mendelian randomization alongside biobank multi-omics allows researchers to prioritize causal drug targets while discarding deceptive secondary markers early in target discovery.',
-      'Valid inference still relies on strict statistical checks against horizontal pleiotropy—ensuring a genetic variant affects disease risk strictly through the studied biological pathway rather than parallel cellular mechanisms.'
+      'Valid inference still relies on strict statistical checks against horizontal pleiotropy to ensure a genetic variant affects disease risk strictly through the studied biological pathway rather than parallel cellular mechanisms.'
     ],
     citations: [
       'Davey Smith G, Ebrahim S. "‘Mendelian randomization’: can genetic epidemiology contribute to understanding environmental determinants of disease?" International Journal of Epidemiology 32(1), 1–22 (2003).',
@@ -578,6 +578,6 @@ export const EDITORIAL_PILLARS = [
   {
     label: '03 · SCIENTIFIC CURIOSITY',
     title: 'Independent Healthcare Education',
-    summary: 'Written for curious readers, students, and researchers—free from commercial clinic marketing or wellness trends.'
+    summary: 'Written for curious readers, students, and researchers, free from commercial clinic marketing or wellness trends.'
   }
 ];

@@ -33,7 +33,7 @@ const SECTION_META = {
     category: 'Health Research',
     eyebrow: 'Section 03 · Evidence, Trials & Epidemiology',
     title: 'Health Research',
-    description: 'Auditing how biomedical hypotheses become clinical evidence—from preclinical assay reproducibility and Phase I–III trial attrition to Mendelian randomization.',
+    description: 'Auditing how biomedical hypotheses become clinical evidence, from preclinical assay reproducibility and Phase I to III trial attrition to Mendelian randomization.',
     heroImage: 'assets/images/science/genomics_pipette_detail.jpg',
     heroAlt: 'Biomedical researcher performing multi-well quantitative bioassay titration',
     seoTitle: 'Health Research · Mishita Maggo | Clinical Evidence & Research Methodology',
@@ -46,7 +46,7 @@ const SECTION_META = {
     category: 'Emerging Healthcare Technologies',
     eyebrow: 'Section 04 · Genomic & Therapeutic Engineering',
     title: 'Emerging Healthcare Technologies',
-    description: 'Investigating frontier biomedical platforms—including CRISPR base editing, prime editing, ionizable lipid nanoparticles, and extrahepatic genetic delivery.',
+    description: 'Investigating frontier biomedical platforms, including CRISPR base editing, prime editing, ionizable lipid nanoparticles, and extrahepatic genetic delivery.',
     heroImage: 'assets/images/science/hero_biotech_lab.jpg',
     heroAlt: 'Biotechnology laboratory bench with microscope objective and microfluidic slides',
     seoTitle: 'Emerging Healthcare Technologies · Mishita Maggo | Gene Editing & Nanomedicine',
@@ -199,7 +199,7 @@ function handleRoute() {
 }
 
 // ==========================================================================
-// 1. HOMEPAGE — Tells About Mishita Maggo & Introduces the 4 Navbar Sections
+// 1. HOMEPAGE: Tells About Mishita Maggo & Introduces the 4 Navbar Sections
 // ==========================================================================
 function renderHome(container) {
   const sectionCards = Object.values(SECTION_META);
@@ -216,7 +216,7 @@ function renderHome(container) {
               I am a Biotechnology graduate and current M.Sc. Biotechnology student exploring human biology, medical science, health research, and emerging healthcare technologies.
             </p>
             <p>
-              I created this biotechnology-led healthcare education platform to make complex scientific ideas easier to understand through research-based articles and visual storytelling—grounded in evidence, curiosity, and clear explanations of the science shaping human health.
+              I created this biotechnology-led healthcare education platform to make complex scientific ideas easier to understand through research-based articles and visual storytelling, grounded in evidence, curiosity, and clear explanations of the science shaping human health.
             </p>
             <div class="hero-actions">
               <a href="/human-biology" class="btn-primary">Explore Research →</a>
@@ -261,7 +261,7 @@ function renderHome(container) {
             <span class="eyebrow">About the Platform</span>
             <h2>An Independent Science Publication, Not a Clinic or Wellness Blog</h2>
             <p>
-              Modern biotechnology and biomedical science progress faster than public scientific literacy. We bridge primary research manuscripts and clear, visual explanation—showing both what we know biologically and where open scientific questions remain.
+              Modern biotechnology and biomedical science progress faster than public scientific literacy. We bridge primary research manuscripts and clear visual explanation, showing both what we know biologically and where open scientific questions remain.
             </p>
             <div class="mission-list">
               ${EDITORIAL_PILLARS.map(p => `

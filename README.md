@@ -1,25 +1,12 @@
-# MAGGO · The Architecture of Continuity
+# Mishita Maggo
 
-A high-fashion editorial publication and luxury portfolio for **MAGGO**, founded by Mishita Maggo.
+A biotechnology-led healthcare education platform created by Mishita Maggo (Biotechnology graduate and M.Sc. Biotechnology student), exploring human biology, medical science, health research, and emerging healthcare technologies through research-based articles and visual storytelling.
 
-## Overview
-MAGGO synthesizes 800 years of regional Indian handcraft intelligence—Bengal Kantha, Kutch needlework, Odisha Pattachitra, Andhra Kalamkari, and Mithila Madhubani—with clean European architectural tailoring and sculptural jewellery.
+## Sections
 
-## Structure
-- `/` - The Editorial Cover Story & Selected Highlights
-- `/story` - Founder's Monograph & Dialogue
-- `/designs` - The Curated Couture, Indie Office Waistcoats, Tailored Blazers, and Artisan Shirts
-- `/journal` - Editorial Archive & Studio Dispatches (Coming Soon)
-- `/inquiries` - Direct Editorial & Design Inquiries
-
-## Development
-Run a local static server:
-```bash
-npx serve -p 3000 .
-```
-Or open `index.html` directly in any modern browser.
-
-## Socials
-- **Instagram:** [maisonmaggo](https://www.instagram.com/maisonmaggo/)
-- **YouTube:** [@maisonmaggo](https://www.youtube.com/@maisonmaggo)
-- **Pinterest:** [maisonmaggo](https://in.pinterest.com/maisonmaggo/)
+- **Home (`/`)**: Personal introduction and overview of the platform's evidence-led methodology.
+- **Human Biology (`/human-biology`)**: Cellular biology, neurobiology, immunology, and systems physiology.
+- **Medical Science (`/medical-science`)**: Liquid biopsy fragmentomics, molecular diagnostics, and targeted immunotherapies.
+- **Health Research (`/health-research`)**: Clinical trial attrition, target validation, and Mendelian randomization.
+- **Emerging Healthcare Technologies (`/emerging-healthcare-technologies`)**: Base editing, prime editing, and ionizable lipid nanoparticles.
+- **Contact (`/contact`)**: Direct correspondence via `mishitamaggo23@gmail.com`.
