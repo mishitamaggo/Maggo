@@ -331,7 +331,7 @@ p.lead {
   display: none !important;
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 820px) {
   .site-nav-links,
   .navbar-cta {
     display: none;

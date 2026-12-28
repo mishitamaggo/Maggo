@@ -28,11 +28,20 @@ const SCOPING_SVG = `
   </svg>
 `;
 
+const REVIEW_SLUGS = [
+  'narrative-review',
+  'systematic-review',
+  'scoping-review',
+  'meta-analysis',
+  'mini-review'
+];
+
 const SECTION_META = {
   'narrative-review': {
-    route: 'narrative-review',
+    route: 'review-articles/narrative-review',
+    parentRoute: 'review-articles',
     category: 'Narrative Review',
-    eyebrow: 'Category 01 · Literature Synthesis',
+    eyebrow: 'Review Article · 01',
     title: 'Narrative Review',
     description: 'Critical overview of existing research.',
     details: 'Narrative reviews synthesize published biomedical and healthcare studies to explain biological mechanisms, trace how evidence has evolved, examine competing interpretations, and identify open questions for future inquiry.',
@@ -44,15 +53,16 @@ const SECTION_META = {
     structure: 'Abstract · Background · Thematic Discussion · Limitations & Future Directions · References',
     heroImage: 'assets/images/science/cellular_microscopy.jpg',
     heroAlt: 'Fluorescence microscopy of human neuronal cells and dendritic networks',
-    seoTitle: 'Narrative Review · Mishita Maggo',
+    seoTitle: 'Narrative Review · Review Articles · Mishita Maggo',
     seoDescription: 'Critical overview of existing research across biotechnology, human biology, and healthcare science.',
-    nextRoute: '/systematic-review',
+    nextRoute: '/review-articles/systematic-review',
     nextLabel: 'Systematic Review →'
   },
   'systematic-review': {
-    route: 'systematic-review',
+    route: 'review-articles/systematic-review',
+    parentRoute: 'review-articles',
     category: 'Systematic Review',
-    eyebrow: 'Category 02 · Structured Evidence',
+    eyebrow: 'Review Article · 02',
     title: 'Systematic Review',
     description: 'Structured synthesis using a predefined methodology.',
     details: 'Systematic reviews address a focused research question using a transparent, reproducible protocol defined before screening begins. Search strategies, eligibility criteria, study selection flow, and quality appraisals are documented in full.',
@@ -64,15 +74,16 @@ const SECTION_META = {
     structure: 'Abstract · Objectives · Search & Screening Methods · Evidence Synthesis · Risk of Bias · References',
     heroImage: 'assets/images/science/genomics_pipette_detail.jpg',
     heroAlt: 'Biomedical researcher performing multi-well quantitative bioassay titration',
-    seoTitle: 'Systematic Review · Mishita Maggo',
+    seoTitle: 'Systematic Review · Review Articles · Mishita Maggo',
     seoDescription: 'Structured synthesis of scientific research using a predefined methodology.',
-    nextRoute: '/scoping-review',
+    nextRoute: '/review-articles/scoping-review',
     nextLabel: 'Scoping Review →'
   },
   'scoping-review': {
-    route: 'scoping-review',
+    route: 'review-articles/scoping-review',
+    parentRoute: 'review-articles',
     category: 'Scoping Review',
-    eyebrow: 'Category 03 · Evidence Mapping',
+    eyebrow: 'Review Article · 03',
     title: 'Scoping Review',
     description: 'Maps existing evidence and research gaps.',
     details: 'Scoping reviews chart the breadth, characteristics, and volume of published research across an emerging or heterogeneous topic. They clarify core concepts, catalog study designs, and highlight where primary research or systematic reviews are still needed.',
@@ -85,15 +96,16 @@ const SECTION_META = {
     heroImage: null,
     heroSvg: SCOPING_SVG,
     heroAlt: 'Evidence mapping matrix for scoping reviews',
-    seoTitle: 'Scoping Review · Mishita Maggo',
+    seoTitle: 'Scoping Review · Review Articles · Mishita Maggo',
     seoDescription: 'Maps existing evidence and research gaps across emerging biomedical and healthcare fields.',
-    nextRoute: '/meta-analysis',
+    nextRoute: '/review-articles/meta-analysis',
     nextLabel: 'Meta-analysis →'
   },
   'meta-analysis': {
-    route: 'meta-analysis',
+    route: 'review-articles/meta-analysis',
+    parentRoute: 'review-articles',
     category: 'Meta-analysis',
-    eyebrow: 'Category 04 · Quantitative Synthesis',
+    eyebrow: 'Review Article · 04',
     title: 'Meta-analysis',
     description: 'Statistical synthesis of comparable research findings.',
     details: 'Meta-analyses quantitatively combine outcomes from independent, comparable studies to estimate overall effect size and precision. Heterogeneity, confidence intervals, sensitivity analyses, and publication bias are evaluated transparently.',
@@ -105,15 +117,16 @@ const SECTION_META = {
     structure: 'Abstract · Selection Criteria · Statistical Methods · Pooled Findings · Interpretation · References',
     heroImage: 'assets/images/science/microfluidic_biochip.jpg',
     heroAlt: 'Microfluidic diagnostic wafer for plasma nucleic acid analysis',
-    seoTitle: 'Meta-analysis · Mishita Maggo',
+    seoTitle: 'Meta-analysis · Review Articles · Mishita Maggo',
     seoDescription: 'Statistical synthesis of comparable research findings in biomedical and healthcare science.',
-    nextRoute: '/mini-review',
+    nextRoute: '/review-articles/mini-review',
     nextLabel: 'Mini Review →'
   },
   'mini-review': {
-    route: 'mini-review',
+    route: 'review-articles/mini-review',
+    parentRoute: 'review-articles',
     category: 'Mini Review',
-    eyebrow: 'Category 05 · Focused Briefing',
+    eyebrow: 'Review Article · 05',
     title: 'Mini Review',
     description: 'Concise review of a focused subject.',
     details: 'Mini reviews offer a crisp, tightly scoped overview of a single biological mechanism, therapeutic class, diagnostic technique, or recent research shift. Written for clarity and speed without sacrificing scientific accuracy or citations.',
@@ -125,15 +138,16 @@ const SECTION_META = {
     structure: 'Summary · Core Concept or Mechanism · Key Developments · Open Questions · Selected References',
     heroImage: 'assets/images/science/pharmacology_molecular.jpg',
     heroAlt: 'Molecular structure model and laboratory glassware on a modern bench',
-    seoTitle: 'Mini Review · Mishita Maggo',
+    seoTitle: 'Mini Review · Review Articles · Mishita Maggo',
     seoDescription: 'Concise scientific review of a focused biomedical or healthcare subject.',
     nextRoute: '/research-article',
     nextLabel: 'Research Article →'
   },
   'research-article': {
     route: 'research-article',
+    parentRoute: null,
     category: 'Research Article',
-    eyebrow: 'Category 06 · Original Findings',
+    eyebrow: 'Original Research',
     title: 'Research Article',
     description: 'Presents original scientific findings.',
     details: 'Research articles report original experimental, computational, or observational studies. Each piece documents a clear objective, reproducible methods, primary results, and a balanced discussion comparing findings against prior literature and study limitations.',
@@ -152,8 +166,9 @@ const SECTION_META = {
   },
   'blog': {
     route: 'blog',
+    parentRoute: null,
     category: 'Blog',
-    eyebrow: 'Category 07 · Accessible Science',
+    eyebrow: 'Accessible Science',
     title: 'Blog',
     description: 'Explains scientific concepts, discoveries and healthcare topics in an accessible format.',
     details: 'The Blog translates foundational biology, emerging discoveries, laboratory methods, and healthcare topics into clear, engaging prose. Pieces stay grounded in credible peer-reviewed sources while remaining approachable for curious readers beyond narrow sub-specialties.',
@@ -167,10 +182,40 @@ const SECTION_META = {
     heroAlt: 'Monochrome brain MRI cross-section on a modern clinical workstation',
     seoTitle: 'Blog · Mishita Maggo',
     seoDescription: 'Explains scientific concepts, discoveries and healthcare topics in an accessible format.',
-    nextRoute: '/narrative-review',
-    nextLabel: 'Narrative Review →'
+    nextRoute: '/review-articles',
+    nextLabel: 'Review Articles →'
   }
 };
+
+const HOME_CARDS = [
+  {
+    route: 'review-articles',
+    eyebrow: '5 Review Formats',
+    title: 'Review Articles',
+    description: 'Narrative reviews, systematic reviews, scoping reviews, meta-analyses, and mini reviews synthesizing published research.',
+    heroImage: 'assets/images/science/cellular_microscopy.jpg',
+    heroAlt: 'Fluorescence microscopy representing scientific review synthesis',
+    footerLeft: 'Explore 5 Formats'
+  },
+  {
+    route: 'research-article',
+    eyebrow: 'Original Research',
+    title: 'Research Article',
+    description: 'Presents original scientific findings.',
+    heroImage: 'assets/images/science/hero_biotech_lab.jpg',
+    heroAlt: 'Biotechnology laboratory bench with microscope objective and microfluidic slides',
+    footerLeft: 'Category Description'
+  },
+  {
+    route: 'blog',
+    eyebrow: 'Accessible Science',
+    title: 'Blog',
+    description: 'Explains scientific concepts, discoveries and healthcare topics in an accessible format.',
+    heroImage: 'assets/images/science/ai_healthcare_imaging.jpg',
+    heroAlt: 'Monochrome brain MRI cross-section on a modern clinical workstation',
+    footerLeft: 'Category Description'
+  }
+];
 
 const state = {
   currentRoute: 'home'
@@ -199,12 +244,17 @@ const STATIC_SEO = {
   home: {
     title: 'Mishita Maggo · Biotechnology-Led Healthcare Education Platform',
     description: 'Mishita Maggo is a biotechnology-led healthcare education platform exploring human biology, medical science, health research, and emerging healthcare technologies.',
-    url: 'https://mishitamaggo.github.io/Maggo/'
+    url: 'https://mishitamaggo.com/'
+  },
+  'review-articles': {
+    title: 'Review Articles · Mishita Maggo',
+    description: 'Explore five scientific review formats: Narrative Review, Systematic Review, Scoping Review, Meta-analysis, and Mini Review.',
+    url: 'https://mishitamaggo.com/review-articles'
   },
   contact: {
     title: 'Contact · Mishita Maggo | Editorial & Research Inquiries',
     description: 'Connect with Mishita Maggo for research collaborations, scientific peer feedback, and editorial inquiries.',
-    url: 'https://mishitamaggo.github.io/Maggo/contact'
+    url: 'https://mishitamaggo.com/contact'
   }
 };
 
@@ -214,7 +264,7 @@ function updatePageSEO(route) {
     ? {
         title: sec.seoTitle,
         description: sec.seoDescription,
-        url: `https://mishitamaggo.github.io/Maggo/${sec.route}`
+        url: `https://mishitamaggo.com/${sec.route}`
       }
     : (STATIC_SEO[route] || STATIC_SEO.home);
 
@@ -233,6 +283,8 @@ function updatePageSEO(route) {
   setAttr('meta[name="twitter:url"]', 'content', meta.url);
 }
 
+const BASE_PATH = (window.location.pathname.startsWith('/Maggo/') || window.location.pathname === '/Maggo') ? '/Maggo' : '';
+
 function getRouteFromPath(pathname) {
   if (!pathname) return 'home';
   let clean = pathname.replace(/^\/+|\/+$/g, '').toLowerCase().replace(/\.html$/, '');
@@ -242,20 +294,32 @@ function getRouteFromPath(pathname) {
   } else if (clean === 'maggo') {
     clean = '';
   }
-  if (clean.includes('/')) clean = clean.split('/')[0];
 
-  if (!clean || clean === 'index' || clean === 'home' || clean === 'about' || clean === 'story') return 'home';
-  if (SECTION_META[clean]) return clean;
-  if (clean === 'journal' || clean === 'articles') return 'blog';
-  if (clean === 'contact' || clean === 'inquiries') return 'contact';
+  const parts = clean ? clean.split('/') : [];
+  const head = parts[0] || '';
+  const tail = parts[1] || '';
+
+  if (!head || head === 'index' || head === 'home' || head === 'about' || head === 'story') return 'home';
+  if (head === 'review-articles') {
+    if (tail && REVIEW_SLUGS.includes(tail)) return tail;
+    return 'review-articles';
+  }
+  if (REVIEW_SLUGS.includes(head)) return head;
+  if (head === 'research-article') return 'research-article';
+  if (head === 'blog' || head === 'journal' || head === 'articles') return 'blog';
+  if (head === 'contact' || head === 'inquiries') return 'contact';
   return 'home';
 }
 
-const BASE_PATH = (window.location.pathname.startsWith('/Maggo/') || window.location.pathname === '/Maggo') ? '/Maggo' : '';
+function getCanonicalPath(route) {
+  if (route === 'home') return '/';
+  if (SECTION_META[route]) return '/' + SECTION_META[route].route;
+  return '/' + route;
+}
 
 export function navigateTo(urlPath) {
   const targetRoute = getRouteFromPath(urlPath);
-  const cleanUrl = BASE_PATH + (targetRoute === 'home' ? '/' : '/' + targetRoute);
+  const cleanUrl = BASE_PATH + getCanonicalPath(targetRoute);
   if (window.location.pathname !== cleanUrl) {
     window.history.pushState({ route: targetRoute }, '', cleanUrl);
   }
@@ -283,8 +347,18 @@ function initRouter() {
 function handleRoute() {
   state.currentRoute = getRouteFromPath(window.location.pathname);
 
+  // Canonicalize legacy direct review URLs (e.g. /narrative-review -> /review-articles/narrative-review)
+  const expectedPath = BASE_PATH + getCanonicalPath(state.currentRoute);
+  if (REVIEW_SLUGS.includes(state.currentRoute) && window.location.pathname !== expectedPath) {
+    window.history.replaceState({ route: state.currentRoute }, '', expectedPath);
+  }
+
   document.querySelectorAll('.nav-link').forEach(link => {
-    link.classList.toggle('active', link.getAttribute('data-route') === state.currentRoute);
+    const linkRoute = link.getAttribute('data-route');
+    const isActive =
+      linkRoute === state.currentRoute ||
+      (linkRoute === 'review-articles' && REVIEW_SLUGS.includes(state.currentRoute));
+    link.classList.toggle('active', isActive);
   });
 
   const mainContent = document.getElementById('main-content');
@@ -293,6 +367,11 @@ function handleRoute() {
   window.scrollTo({ top: 0, behavior: 'smooth' });
   closeMobileMenu();
   updatePageSEO(state.currentRoute);
+
+  if (state.currentRoute === 'review-articles') {
+    renderReviewArticlesHub(mainContent);
+    return;
+  }
 
   if (SECTION_META[state.currentRoute]) {
     renderSectionPage(mainContent, SECTION_META[state.currentRoute]);
@@ -312,11 +391,9 @@ function handleRoute() {
 }
 
 // ==========================================================================
-// 1. HOMEPAGE (Exact Live Layout & Copy, Linking to the 7 New Categories)
+// 1. HOMEPAGE (Exact Live Layout & Theme)
 // ==========================================================================
 function renderHome(container) {
-  const sectionCards = Object.values(SECTION_META);
-
   container.innerHTML = `
     <!-- ABOUT MISHITA MAGGO HERO -->
     <section class="hero-platform">
@@ -332,7 +409,7 @@ function renderHome(container) {
               I created this biotechnology-led healthcare education platform to make complex scientific ideas easier to understand through research-based articles and visual storytelling, grounded in evidence, curiosity, and clear explanations of the science shaping human health.
             </p>
             <div class="hero-actions">
-              <a href="/narrative-review" class="btn-primary">Explore Categories →</a>
+              <a href="/review-articles" class="btn-primary">Explore Review Articles →</a>
               <a href="/contact" class="btn-secondary">Get in Touch</a>
             </div>
             <div class="hero-metrics">
@@ -385,34 +462,32 @@ function renderHome(container) {
       </div>
     </section>
 
-    <!-- SEVEN CATEGORIES OVERVIEW -->
+    <!-- TOP-LEVEL CATEGORIES OVERVIEW -->
     <section class="platform-section" style="border-bottom: none;">
       <div class="container">
         <div class="section-header-row">
           <div class="section-header-copy">
             <span class="eyebrow">Explore the Platform</span>
             <h2>Publication Categories</h2>
-            <p>Navigate directly to each content type using the sections above or select a category below to read what it covers.</p>
+            <p>Browse our review article formats, original research articles, and accessible science blog.</p>
           </div>
         </div>
 
-        <div class="visuals-grid" style="margin-bottom: 0;">
-          ${sectionCards.map(sec => `
-            <article class="article-card" onclick="navigateTo('/${sec.route}')">
-              ${(sec.heroImage || sec.heroSvg) ? `
-                <div class="article-card-img">
-                  ${sec.heroSvg ? sec.heroSvg : `<img src="${sec.heroImage}" alt="${sec.heroAlt}" loading="lazy">`}
-                </div>
-              ` : ''}
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+          ${HOME_CARDS.map(card => `
+            <article class="article-card" onclick="navigateTo('/${card.route}')">
+              <div class="article-card-img">
+                <img src="${card.heroImage}" alt="${card.heroAlt}" loading="lazy">
+              </div>
               <div class="article-card-body">
                 <div class="article-card-meta">
-                  <span class="eyebrow">${sec.eyebrow}</span>
+                  <span class="eyebrow">${card.eyebrow}</span>
                   <span class="meta-tag">Forthcoming</span>
                 </div>
-                <h3 class="article-card-title">${sec.title}</h3>
-                <p class="article-card-excerpt">${sec.description}</p>
+                <h3 class="article-card-title">${card.title}</h3>
+                <p class="article-card-excerpt">${card.description}</p>
                 <div class="article-card-footer">
-                  <span>Category Description</span>
+                  <span>${card.footerLeft}</span>
                   <span>Enter Section →</span>
                 </div>
               </div>
@@ -425,7 +500,60 @@ function renderHome(container) {
 }
 
 // ==========================================================================
-// 2. DEDICATED CATEGORY PAGE (Description Only, Zero Fake Publications)
+// 2. REVIEW ARTICLES HUB (/review-articles)
+// ==========================================================================
+function renderReviewArticlesHub(container) {
+  const reviewCards = REVIEW_SLUGS.map(slug => SECTION_META[slug]);
+
+  container.innerHTML = `
+    <section class="subpage-header">
+      <div class="container">
+        <span class="eyebrow">Evidence Synthesis · 5 Categories</span>
+        <h1>Review Articles</h1>
+        <p class="lead">
+          Scientific reviews organized by methodology. Each category defines how literature is selected, analyzed, and synthesized, ensuring clear distinction between narrative overviews, structured reviews, and quantitative meta-analyses.
+        </p>
+      </div>
+    </section>
+
+    <section class="platform-section" style="border-bottom: none;">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header-copy">
+            <span class="eyebrow">Review Categories</span>
+            <h2>Browse by Review Type</h2>
+          </div>
+          <span class="meta-tag">0 Published · Forthcoming</span>
+        </div>
+
+        <div class="visuals-grid" style="margin-bottom: 0;">
+          ${reviewCards.map(sec => `
+            <article class="article-card" onclick="navigateTo('/${sec.route}')">
+              <div class="article-card-img">
+                ${sec.heroSvg ? sec.heroSvg : `<img src="${sec.heroImage}" alt="${sec.heroAlt}" loading="lazy">`}
+              </div>
+              <div class="article-card-body">
+                <div class="article-card-meta">
+                  <span class="eyebrow">${sec.eyebrow}</span>
+                  <span class="meta-tag">Forthcoming</span>
+                </div>
+                <h3 class="article-card-title">${sec.title}</h3>
+                <p class="article-card-excerpt">${sec.description}</p>
+                <div class="article-card-footer">
+                  <span>/${sec.route}</span>
+                  <span>Enter Category →</span>
+                </div>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+// ==========================================================================
+// 3. DEDICATED CATEGORY PAGE (Description Only, Zero Fake Publications)
 // ==========================================================================
 function renderSectionPage(container, meta) {
   const sectionArticles = ARTICLES.filter(a => a.category === meta.category);
@@ -433,6 +561,11 @@ function renderSectionPage(container, meta) {
   container.innerHTML = `
     <section class="subpage-header">
       <div class="container">
+        ${meta.parentRoute ? `
+          <div style="margin-bottom: 0.75rem;">
+            <a href="/${meta.parentRoute}" class="meta-tag" style="text-decoration: underline;">← Review Articles</a>
+          </div>
+        ` : ''}
         <span class="eyebrow">${meta.eyebrow}</span>
         <h1>${meta.title}</h1>
         <p class="lead">${meta.description}</p>
@@ -496,7 +629,7 @@ function renderSectionPage(container, meta) {
 }
 
 // ==========================================================================
-// 3. CONTACT PAGE (Exact Live Layout, Updated Category Dropdown)
+// 4. CONTACT PAGE (Exact Live Layout, Updated Category Dropdown)
 // ==========================================================================
 function renderContact(container) {
   container.innerHTML = `
@@ -546,6 +679,7 @@ function renderContact(container) {
             <div class="form-group full-width">
               <label class="form-label">Category / Topic</label>
               <select name="type">
+                <option value="Review Articles">Review Articles (General)</option>
                 <option value="Narrative Review">Narrative Review</option>
                 <option value="Systematic Review">Systematic Review</option>
                 <option value="Scoping Review">Scoping Review</option>
