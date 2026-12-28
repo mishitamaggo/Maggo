@@ -1,12 +1,14 @@
 # Mishita Maggo
 
-A biotechnology-led healthcare education platform created by Mishita Maggo (Biotechnology graduate and M.Sc. Biotechnology student), exploring human biology, medical science, health research, and emerging healthcare technologies through research-based articles and visual storytelling.
+A biotechnology-led healthcare education platform created by Mishita Maggo (Biotechnology graduate and M.Sc. Biotechnology student).
 
-## Sections
+## Categories
 
-- **Home (`/`)**: Personal introduction and overview of the platform's evidence-led methodology.
-- **Human Biology (`/human-biology`)**: Cellular biology, neurobiology, immunology, and systems physiology.
-- **Medical Science (`/medical-science`)**: Liquid biopsy fragmentomics, molecular diagnostics, and targeted immunotherapies.
-- **Health Research (`/health-research`)**: Clinical trial attrition, target validation, and Mendelian randomization.
-- **Emerging Healthcare Technologies (`/emerging-healthcare-technologies`)**: Base editing, prime editing, and ionizable lipid nanoparticles.
+- **Narrative Review (`/narrative-review`)**: Critical overview of existing research.
+- **Systematic Review (`/systematic-review`)**: Structured synthesis using a predefined methodology.
+- **Scoping Review (`/scoping-review`)**: Maps existing evidence and research gaps.
+- **Meta-analysis (`/meta-analysis`)**: Statistical synthesis of comparable research findings.
+- **Mini Review (`/mini-review`)**: Concise review of a focused subject.
+- **Research Article (`/research-article`)**: Presents original scientific findings.
+- **Blog (`/blog`)**: Explains scientific concepts, discoveries and healthcare topics in an accessible format.
 - **Contact (`/contact`)**: Direct correspondence via `mishitamaggo23@gmail.com`.

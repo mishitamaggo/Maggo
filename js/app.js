@@ -1,58 +1,174 @@
 // MISHITA MAGGO · Biotechnology-Led Healthcare Education Platform
-import { ARTICLES, VISUAL_EXPLAINERS, EDITORIAL_PILLARS } from './data.js';
+import { ARTICLES, EDITORIAL_PILLARS } from './data.js';
+
+const SCOPING_SVG = `
+  <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Evidence mapping schematic for scoping reviews" style="width:100%;height:100%;display:block;background:#FFFFFF;">
+    <rect width="640" height="400" fill="#FFFFFF"/>
+    <text x="28" y="34" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#000000">EVIDENCE MAPPING MATRIX</text>
+    <line x1="28" y1="48" x2="612" y2="48" stroke="#BDBDBD" stroke-width="1"/>
+    <line x1="28" y1="140" x2="612" y2="140" stroke="#E5E5E5" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="28" y1="225" x2="612" y2="225" stroke="#E5E5E5" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="28" y1="310" x2="612" y2="310" stroke="#BDBDBD" stroke-width="1"/>
+    <line x1="160" y1="74" x2="160" y2="310" stroke="#E5E5E5" stroke-width="1"/>
+    <line x1="310" y1="74" x2="310" y2="310" stroke="#E5E5E5" stroke-width="1"/>
+    <line x1="460" y1="74" x2="460" y2="310" stroke="#E5E5E5" stroke-width="1"/>
+    <circle cx="160" cy="140" r="34" fill="#000000"/>
+    <circle cx="310" cy="140" r="18" fill="#BDBDBD"/>
+    <circle cx="460" cy="140" r="24" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="5 3"/>
+    <circle cx="160" cy="225" r="22" fill="#BDBDBD"/>
+    <circle cx="310" cy="225" r="30" fill="#000000"/>
+    <circle cx="460" cy="225" r="12" fill="none" stroke="#000000" stroke-width="2"/>
+    <text x="160" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">STUDIES</text>
+    <text x="310" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">METHODS</text>
+    <text x="460" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#000000">GAPS</text>
+    <rect x="406" y="358" width="12" height="12" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="426" y="368" font-family="Inter, sans-serif" font-size="10" fill="#000000">Research gap</text>
+    <circle cx="520" cy="364" r="6" fill="#000000"/>
+    <text x="534" y="368" font-family="Inter, sans-serif" font-size="10" fill="#000000">Evidence density</text>
+  </svg>
+`;
 
 const SECTION_META = {
-  'human-biology': {
-    route: 'human-biology',
-    category: 'Human Biology',
-    eyebrow: 'Section 01 · Cellular & Systems Physiology',
-    title: 'Human Biology',
-    description: 'Exploring how human cells, neural networks, immune pathways, and organ-level physiology maintain homeostasis and adapt across health and disease.',
+  'narrative-review': {
+    route: 'narrative-review',
+    category: 'Narrative Review',
+    eyebrow: 'Category 01 · Literature Synthesis',
+    title: 'Narrative Review',
+    description: 'Critical overview of existing research.',
+    details: 'Narrative reviews synthesize published biomedical and healthcare studies to explain biological mechanisms, trace how evidence has evolved, examine competing interpretations, and identify open questions for future inquiry.',
+    scope: [
+      'Contextualizes foundational discoveries alongside recent peer-reviewed research',
+      'Weighs strengths, limitations, and unresolved debates across studies',
+      'Clearly distinguished from structured systematic reviews'
+    ],
+    structure: 'Abstract · Background · Thematic Discussion · Limitations & Future Directions · References',
     heroImage: 'assets/images/science/cellular_microscopy.jpg',
     heroAlt: 'Fluorescence microscopy of human neuronal cells and dendritic networks',
-    seoTitle: 'Human Biology · Mishita Maggo | Neurobiology, Immunology & Physiology',
-    seoDescription: 'Research-based explainers and anatomical illustrations exploring human cellular biology, synaptic pruning, and cardiopulmonary physiology.',
-    nextRoute: '/medical-science',
-    nextLabel: 'Medical Science →'
+    seoTitle: 'Narrative Review · Mishita Maggo',
+    seoDescription: 'Critical overview of existing research across biotechnology, human biology, and healthcare science.',
+    nextRoute: '/systematic-review',
+    nextLabel: 'Systematic Review →'
   },
-  'medical-science': {
-    route: 'medical-science',
-    category: 'Medical Science',
-    eyebrow: 'Section 02 · Diagnostics & Molecular Pathology',
-    title: 'Medical Science',
-    description: 'Examining molecular mechanisms of disease, liquid biopsy fragmentomics, biomarker diagnostics, and targeted biological therapeutics.',
-    heroImage: 'assets/images/science/microfluidic_biochip.jpg',
-    heroAlt: 'Microfluidic diagnostic wafer for plasma nucleic acid analysis',
-    seoTitle: 'Medical Science · Mishita Maggo | Molecular Diagnostics & Immunotherapy',
-    seoDescription: 'Clear scientific articles and diagrams on circulating tumor DNA fragmentomics, bispecific antibodies, and modern clinical diagnostics.',
-    nextRoute: '/health-research',
-    nextLabel: 'Health Research →'
-  },
-  'health-research': {
-    route: 'health-research',
-    category: 'Health Research',
-    eyebrow: 'Section 03 · Evidence, Trials & Epidemiology',
-    title: 'Health Research',
-    description: 'Auditing how biomedical hypotheses become clinical evidence, from preclinical assay reproducibility and Phase I to III trial attrition to Mendelian randomization.',
+  'systematic-review': {
+    route: 'systematic-review',
+    category: 'Systematic Review',
+    eyebrow: 'Category 02 · Structured Evidence',
+    title: 'Systematic Review',
+    description: 'Structured synthesis using a predefined methodology.',
+    details: 'Systematic reviews address a focused research question using a transparent, reproducible protocol defined before screening begins. Search strategies, eligibility criteria, study selection flow, and quality appraisals are documented in full.',
+    scope: [
+      'Predefined research question and reproducible database search strings',
+      'Explicit inclusion, exclusion, and risk-of-bias criteria',
+      'Used strictly when a formal systematic methodology has been followed'
+    ],
+    structure: 'Abstract · Objectives · Search & Screening Methods · Evidence Synthesis · Risk of Bias · References',
     heroImage: 'assets/images/science/genomics_pipette_detail.jpg',
     heroAlt: 'Biomedical researcher performing multi-well quantitative bioassay titration',
-    seoTitle: 'Health Research · Mishita Maggo | Clinical Evidence & Research Methodology',
-    seoDescription: 'Understanding clinical trial attrition, target validation, assay design, and causal inference in biomedical health research.',
-    nextRoute: '/emerging-healthcare-technologies',
-    nextLabel: 'Emerging Healthcare Technologies →'
+    seoTitle: 'Systematic Review · Mishita Maggo',
+    seoDescription: 'Structured synthesis of scientific research using a predefined methodology.',
+    nextRoute: '/scoping-review',
+    nextLabel: 'Scoping Review →'
   },
-  'emerging-healthcare-technologies': {
-    route: 'emerging-healthcare-technologies',
-    category: 'Emerging Healthcare Technologies',
-    eyebrow: 'Section 04 · Genomic & Therapeutic Engineering',
-    title: 'Emerging Healthcare Technologies',
-    description: 'Investigating frontier biomedical platforms, including CRISPR base editing, prime editing, ionizable lipid nanoparticles, and extrahepatic genetic delivery.',
+  'scoping-review': {
+    route: 'scoping-review',
+    category: 'Scoping Review',
+    eyebrow: 'Category 03 · Evidence Mapping',
+    title: 'Scoping Review',
+    description: 'Maps existing evidence and research gaps.',
+    details: 'Scoping reviews chart the breadth, characteristics, and volume of published research across an emerging or heterogeneous topic. They clarify core concepts, catalog study designs, and highlight where primary research or systematic reviews are still needed.',
+    scope: [
+      'Explores broad or rapidly evolving biomedical and healthcare topics',
+      'Maps study types, conceptual frameworks, and methodological trends',
+      'Identifies under-researched areas and evidence gaps'
+    ],
+    structure: 'Abstract · Rationale · Mapping Approach · Evidence Landscape · Research Gaps · References',
+    heroImage: null,
+    heroSvg: SCOPING_SVG,
+    heroAlt: 'Evidence mapping matrix for scoping reviews',
+    seoTitle: 'Scoping Review · Mishita Maggo',
+    seoDescription: 'Maps existing evidence and research gaps across emerging biomedical and healthcare fields.',
+    nextRoute: '/meta-analysis',
+    nextLabel: 'Meta-analysis →'
+  },
+  'meta-analysis': {
+    route: 'meta-analysis',
+    category: 'Meta-analysis',
+    eyebrow: 'Category 04 · Quantitative Synthesis',
+    title: 'Meta-analysis',
+    description: 'Statistical synthesis of comparable research findings.',
+    details: 'Meta-analyses quantitatively combine outcomes from independent, comparable studies to estimate overall effect size and precision. Heterogeneity, confidence intervals, sensitivity analyses, and publication bias are evaluated transparently.',
+    scope: [
+      'Pools comparable quantitative data across eligible primary studies',
+      'Reports effect estimates, confidence intervals, and heterogeneity metrics',
+      'Assesses robustness through sensitivity analyses and bias checks'
+    ],
+    structure: 'Abstract · Selection Criteria · Statistical Methods · Pooled Findings · Interpretation · References',
+    heroImage: 'assets/images/science/microfluidic_biochip.jpg',
+    heroAlt: 'Microfluidic diagnostic wafer for plasma nucleic acid analysis',
+    seoTitle: 'Meta-analysis · Mishita Maggo',
+    seoDescription: 'Statistical synthesis of comparable research findings in biomedical and healthcare science.',
+    nextRoute: '/mini-review',
+    nextLabel: 'Mini Review →'
+  },
+  'mini-review': {
+    route: 'mini-review',
+    category: 'Mini Review',
+    eyebrow: 'Category 05 · Focused Briefing',
+    title: 'Mini Review',
+    description: 'Concise review of a focused subject.',
+    details: 'Mini reviews offer a crisp, tightly scoped overview of a single biological mechanism, therapeutic class, diagnostic technique, or recent research shift. Written for clarity and speed without sacrificing scientific accuracy or citations.',
+    scope: [
+      'Concentrates on one clearly bounded pathway, method, or clinical question',
+      'Distills recent findings and immediate scientific takeaways',
+      'Supported by a focused list of landmark primary and review references'
+    ],
+    structure: 'Summary · Core Concept or Mechanism · Key Developments · Open Questions · Selected References',
+    heroImage: 'assets/images/science/pharmacology_molecular.jpg',
+    heroAlt: 'Molecular structure model and laboratory glassware on a modern bench',
+    seoTitle: 'Mini Review · Mishita Maggo',
+    seoDescription: 'Concise scientific review of a focused biomedical or healthcare subject.',
+    nextRoute: '/research-article',
+    nextLabel: 'Research Article →'
+  },
+  'research-article': {
+    route: 'research-article',
+    category: 'Research Article',
+    eyebrow: 'Category 06 · Original Findings',
+    title: 'Research Article',
+    description: 'Presents original scientific findings.',
+    details: 'Research articles report original experimental, computational, or observational studies. Each piece documents a clear objective, reproducible methods, primary results, and a balanced discussion comparing findings against prior literature and study limitations.',
+    scope: [
+      'Reports original laboratory, computational, or observational data',
+      'Provides transparent methods, controls, and statistical analyses',
+      'Clearly separates observed results from interpretive discussion'
+    ],
+    structure: 'Abstract · Introduction · Methods · Results · Discussion · Limitations · References',
     heroImage: 'assets/images/science/hero_biotech_lab.jpg',
     heroAlt: 'Biotechnology laboratory bench with microscope objective and microfluidic slides',
-    seoTitle: 'Emerging Healthcare Technologies · Mishita Maggo | Gene Editing & Nanomedicine',
-    seoDescription: 'Research-led explanations and technical schematics on programmable base editing, lipid nanoparticles, and translational biotechnology.',
-    nextRoute: '/human-biology',
-    nextLabel: 'Human Biology →'
+    seoTitle: 'Research Article · Mishita Maggo',
+    seoDescription: 'Original scientific findings in biotechnology, molecular biology, and healthcare research.',
+    nextRoute: '/blog',
+    nextLabel: 'Blog →'
+  },
+  'blog': {
+    route: 'blog',
+    category: 'Blog',
+    eyebrow: 'Category 07 · Accessible Science',
+    title: 'Blog',
+    description: 'Explains scientific concepts, discoveries and healthcare topics in an accessible format.',
+    details: 'The Blog translates foundational biology, emerging discoveries, laboratory methods, and healthcare topics into clear, engaging prose. Pieces stay grounded in credible peer-reviewed sources while remaining approachable for curious readers beyond narrow sub-specialties.',
+    scope: [
+      'Plain-language explainers of core scientific and healthcare concepts',
+      'Thoughtful commentary on discoveries and research literacy',
+      'Evidence-led writing free from wellness hype or sensational claims'
+    ],
+    structure: 'Introduction · Plain-Language Breakdown · Why It Matters · Further Reading',
+    heroImage: 'assets/images/science/ai_healthcare_imaging.jpg',
+    heroAlt: 'Monochrome brain MRI cross-section on a modern clinical workstation',
+    seoTitle: 'Blog · Mishita Maggo',
+    seoDescription: 'Explains scientific concepts, discoveries and healthcare topics in an accessible format.',
+    nextRoute: '/narrative-review',
+    nextLabel: 'Narrative Review →'
   }
 };
 
@@ -129,10 +245,8 @@ function getRouteFromPath(pathname) {
   if (clean.includes('/')) clean = clean.split('/')[0];
 
   if (!clean || clean === 'index' || clean === 'home' || clean === 'about' || clean === 'story') return 'home';
-  if (clean === 'human-biology') return 'human-biology';
-  if (clean === 'medical-science' || clean === 'designs') return 'medical-science';
-  if (clean === 'health-research' || clean === 'articles' || clean === 'journal') return 'health-research';
-  if (clean === 'emerging-healthcare-technologies' || clean === 'visuals') return 'emerging-healthcare-technologies';
+  if (SECTION_META[clean]) return clean;
+  if (clean === 'journal' || clean === 'articles') return 'blog';
   if (clean === 'contact' || clean === 'inquiries') return 'contact';
   return 'home';
 }
@@ -147,7 +261,6 @@ export function navigateTo(urlPath) {
   }
   handleRoute();
 }
-
 window.navigateTo = navigateTo;
 
 function initRouter() {
@@ -199,7 +312,7 @@ function handleRoute() {
 }
 
 // ==========================================================================
-// 1. HOMEPAGE: Tells About Mishita Maggo & Introduces the 4 Navbar Sections
+// 1. HOMEPAGE (Exact Live Layout & Copy, Linking to the 7 New Categories)
 // ==========================================================================
 function renderHome(container) {
   const sectionCards = Object.values(SECTION_META);
@@ -219,7 +332,7 @@ function renderHome(container) {
               I created this biotechnology-led healthcare education platform to make complex scientific ideas easier to understand through research-based articles and visual storytelling, grounded in evidence, curiosity, and clear explanations of the science shaping human health.
             </p>
             <div class="hero-actions">
-              <a href="/human-biology" class="btn-primary">Explore Research →</a>
+              <a href="/narrative-review" class="btn-primary">Explore Categories →</a>
               <a href="/contact" class="btn-secondary">Get in Touch</a>
             </div>
             <div class="hero-metrics">
@@ -252,64 +365,59 @@ function renderHome(container) {
     <!-- PURPOSE & METHODOLOGY -->
     <section class="platform-section">
       <div class="container">
-        <div class="mission-split">
-          <div class="mission-illustration-frame">
-            <img src="assets/images/science/medical_illustration_anatomy.jpg" alt="Neuro-vascular and pulmonary alveolar anatomical medical illustration" loading="lazy">
-          </div>
-
-          <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+          <div style="max-width: 780px; display: flex; flex-direction: column; gap: 0.75rem;">
             <span class="eyebrow">About the Platform</span>
             <h2>An Independent Science Publication, Not a Clinic or Wellness Blog</h2>
             <p>
               Modern biotechnology and biomedical science progress faster than public scientific literacy. We bridge primary research manuscripts and clear visual explanation, showing both what we know biologically and where open scientific questions remain.
             </p>
-            <div class="mission-list">
-              ${EDITORIAL_PILLARS.map(p => `
-                <div class="mission-item">
-                  <h3>${p.title}</h3>
-                  <p>${p.summary}</p>
-                </div>
-              `).join('')}
-            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 0.5rem;">
+            ${EDITORIAL_PILLARS.map(p => `
+              <div class="mission-item">
+                <h3>${p.title}</h3>
+                <p>${p.summary}</p>
+              </div>
+            `).join('')}
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FOUR CORE SECTIONS OVERVIEW (LINKS TO NAVBAR SECTIONS) -->
+    <!-- SEVEN CATEGORIES OVERVIEW -->
     <section class="platform-section" style="border-bottom: none;">
       <div class="container">
         <div class="section-header-row">
           <div class="section-header-copy">
             <span class="eyebrow">Explore the Platform</span>
-            <h2>Four Core Areas of Inquiry</h2>
-            <p>Navigate directly to each discipline using the sections above or select an area below to read its research articles and visual diagrams.</p>
+            <h2>Publication Categories</h2>
+            <p>Navigate directly to each content type using the sections above or select a category below to read what it covers.</p>
           </div>
         </div>
 
         <div class="visuals-grid" style="margin-bottom: 0;">
-          ${sectionCards.map(sec => {
-            const count = ARTICLES.filter(a => a.category === sec.category).length;
-            return `
-              <article class="article-card" onclick="navigateTo('/${sec.route}')">
+          ${sectionCards.map(sec => `
+            <article class="article-card" onclick="navigateTo('/${sec.route}')">
+              ${(sec.heroImage || sec.heroSvg) ? `
                 <div class="article-card-img">
-                  <img src="${sec.heroImage}" alt="${sec.heroAlt}" loading="lazy">
+                  ${sec.heroSvg ? sec.heroSvg : `<img src="${sec.heroImage}" alt="${sec.heroAlt}" loading="lazy">`}
                 </div>
-                <div class="article-card-body">
-                  <div class="article-card-meta">
-                    <span class="eyebrow">${sec.eyebrow}</span>
-                    <span class="meta-tag">${count} Studies</span>
-                  </div>
-                  <h3 class="article-card-title">${sec.title}</h3>
-                  <p class="article-card-excerpt">${sec.description}</p>
-                  <div class="article-card-footer">
-                    <span>Research Articles &amp; Diagrams</span>
-                    <span>Enter Section →</span>
-                  </div>
+              ` : ''}
+              <div class="article-card-body">
+                <div class="article-card-meta">
+                  <span class="eyebrow">${sec.eyebrow}</span>
+                  <span class="meta-tag">Forthcoming</span>
                 </div>
-              </article>
-            `;
-          }).join('')}
+                <h3 class="article-card-title">${sec.title}</h3>
+                <p class="article-card-excerpt">${sec.description}</p>
+                <div class="article-card-footer">
+                  <span>Category Description</span>
+                  <span>Enter Section →</span>
+                </div>
+              </div>
+            </article>
+          `).join('')}
         </div>
       </div>
     </section>
@@ -317,11 +425,10 @@ function renderHome(container) {
 }
 
 // ==========================================================================
-// 2. DEDICATED DISCIPLINE SECTION VIEW (All 4 Navbar Sections)
+// 2. DEDICATED CATEGORY PAGE (Description Only, Zero Fake Publications)
 // ==========================================================================
 function renderSectionPage(container, meta) {
   const sectionArticles = ARTICLES.filter(a => a.category === meta.category);
-  const sectionVisuals = VISUAL_EXPLAINERS.filter(v => v.discipline === meta.category);
 
   container.innerHTML = `
     <section class="subpage-header">
@@ -332,81 +439,64 @@ function renderSectionPage(container, meta) {
       </div>
     </section>
 
-    <!-- RESEARCH-BASED ARTICLES IN THIS SECTION -->
+    <!-- CATEGORY DESCRIPTION -->
     <section class="platform-section">
       <div class="container">
-        <div class="section-header-row">
-          <div class="section-header-copy">
-            <span class="eyebrow">Research-Based Articles</span>
-            <h2>Studies &amp; Literature Syntheses</h2>
-          </div>
-          <span class="meta-tag">${sectionArticles.length} Published Studies</span>
-        </div>
+        <div class="${(meta.heroImage || meta.heroSvg) ? 'mission-split' : ''}" style="${(meta.heroImage || meta.heroSvg) ? '' : 'max-width: 820px;'}">
+          ${(meta.heroImage || meta.heroSvg) ? `
+            <div class="mission-illustration-frame">
+              ${meta.heroSvg ? meta.heroSvg : `<img src="${meta.heroImage}" alt="${meta.heroAlt}" loading="eager">`}
+            </div>
+          ` : ''}
 
-        <div class="visuals-grid" style="margin-bottom: 0;">
-          ${sectionArticles.map(article => `
-            <article class="article-card" onclick="openArticleReader('${article.id}')">
-              <div class="article-card-img">
-                <img src="${article.image}" alt="${article.title}" loading="lazy">
-              </div>
-              <div class="article-card-body">
-                <div class="article-card-meta">
-                  <span class="eyebrow">${article.issue}</span>
-                  <span class="meta-tag">${article.readTime}</span>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <span class="eyebrow">About This Category</span>
+            <h2>${meta.title}</h2>
+            <p>${meta.details}</p>
+            <div class="mission-list">
+              ${meta.scope.map(item => `
+                <div class="mission-item">
+                  <p>${item}</p>
                 </div>
-                <h3 class="article-card-title">${article.title}</h3>
-                <p class="article-card-excerpt">${article.excerpt}</p>
-                <div class="article-card-footer">
-                  <span>${article.date}</span>
-                  <span>Read Full Article →</span>
-                </div>
-              </div>
-            </article>
-          `).join('')}
+              `).join('')}
+            </div>
+            <div style="border-top: 1px solid var(--color-grey); padding-top: 1rem; margin-top: 0.25rem;">
+              <span class="meta-tag">Typical Structure</span>
+              <p style="font-size: 0.92rem; margin-top: 0.35rem;">${meta.structure}</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- VISUAL STORYTELLING & DIAGRAMS IN THIS SECTION -->
+    <!-- PUBLICATIONS STATUS -->
     <section class="platform-section" style="border-bottom: none;">
       <div class="container">
         <div class="section-header-row">
           <div class="section-header-copy">
-            <span class="eyebrow">Visual Storytelling</span>
-            <h2>Scientific Diagrams &amp; Plates</h2>
-            <p>Clean technical schematics and illustrations explaining the core mechanisms within ${meta.title}.</p>
+            <span class="eyebrow">Publications</span>
+            <h2>${meta.title} Archive</h2>
           </div>
           <a href="${meta.nextRoute}" class="btn-secondary">Next: ${meta.nextLabel}</a>
         </div>
 
-        <div class="visuals-grid" style="margin-bottom: 0;">
-          ${sectionVisuals.map(item => `
-            <article class="visual-card" onclick="openVisualModal('${item.id}')">
-              <div class="visual-card-canvas">
-                ${item.svg ? item.svg : `<img src="${item.image}" alt="${item.title}" loading="lazy">`}
-              </div>
-              <div class="visual-card-body">
-                <div class="article-card-meta">
-                  <span class="eyebrow">${item.figureNumber} · ${item.category}</span>
-                  <span class="meta-tag">${item.origin}</span>
-                </div>
-                <h3>${item.title}</h3>
-                <p style="font-size: 0.9rem;">${item.subtitle}</p>
-                <div class="article-card-footer" style="margin-top: 0.5rem;">
-                  <span>Click to expand schematic</span>
-                  <span>Inspect →</span>
-                </div>
-              </div>
-            </article>
-          `).join('')}
-        </div>
+        ${sectionArticles.length === 0 ? `
+          <div class="contact-card" style="padding: 2.5rem; text-align: center;">
+            <span class="meta-tag">Forthcoming</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin: 0.65rem 0 0.5rem;">No publications yet</h3>
+            <p style="max-width: 56ch; margin: 0 auto 1.25rem;">
+              Publications in ${meta.title} will be added here as research, writing, and referencing are completed.
+            </p>
+            <a href="/contact" class="btn-primary">Get in Touch</a>
+          </div>
+        ` : ''}
       </div>
     </section>
   `;
 }
 
 // ==========================================================================
-// 3. CONTACT PAGE (Email Correspondence Only)
+// 3. CONTACT PAGE (Exact Live Layout, Updated Category Dropdown)
 // ==========================================================================
 function renderContact(container) {
   container.innerHTML = `
@@ -454,12 +544,15 @@ function renderContact(container) {
               <input type="email" name="email" required placeholder="name@institution.edu">
             </div>
             <div class="form-group full-width">
-              <label class="form-label">Section / Topic</label>
+              <label class="form-label">Category / Topic</label>
               <select name="type">
-                <option value="Human Biology">Human Biology</option>
-                <option value="Medical Science">Medical Science</option>
-                <option value="Health Research">Health Research</option>
-                <option value="Emerging Healthcare Technologies">Emerging Healthcare Technologies</option>
+                <option value="Narrative Review">Narrative Review</option>
+                <option value="Systematic Review">Systematic Review</option>
+                <option value="Scoping Review">Scoping Review</option>
+                <option value="Meta-analysis">Meta-analysis</option>
+                <option value="Mini Review">Mini Review</option>
+                <option value="Research Article">Research Article</option>
+                <option value="Blog">Blog</option>
                 <option value="General Editorial">General Editorial &amp; Collaboration</option>
               </select>
             </div>
@@ -486,125 +579,6 @@ function renderContact(container) {
     });
   }
 }
-
-// ==========================================================================
-// 4. INTERACTIVE READER & DIAGRAM MODALS
-// ==========================================================================
-function ensureModal() {
-  let modal = document.getElementById('pub-reader-modal');
-  if (!modal) {
-    modal = document.createElement('div');
-    modal.id = 'pub-reader-modal';
-    modal.className = 'pub-modal-backdrop';
-    document.body.appendChild(modal);
-  }
-  return modal;
-}
-
-window.closePublicationModal = function() {
-  const modal = document.getElementById('pub-reader-modal');
-  if (modal) {
-    modal.classList.remove('active');
-    document.body.style.overflow = '';
-  }
-};
-
-window.openArticleReader = function(articleId) {
-  const article = ARTICLES.find(a => a.id === articleId);
-  if (!article) return;
-
-  const modal = ensureModal();
-  modal.innerHTML = `
-    <div class="pub-modal-dialog" onclick="event.stopPropagation()">
-      <div class="pub-modal-header">
-        <span class="eyebrow">${article.category} · ${article.readTime}</span>
-        <button type="button" class="pub-modal-close" onclick="closePublicationModal()" aria-label="Close">✕</button>
-      </div>
-      <div class="pub-modal-scroll">
-        <div>
-          <h2 style="font-size: clamp(1.55rem, 2.8vw, 2.2rem); margin-bottom: 0.65rem;">${article.title}</h2>
-          <p class="lead" style="margin-bottom: 0.85rem;">${article.subtitle}</p>
-          <div class="meta-tag" style="border-top: 1px solid var(--color-grey); border-bottom: 1px solid var(--color-grey); padding: 0.5rem 0;">
-            BY ${article.author.toUpperCase()} · ${article.date}
-          </div>
-        </div>
-
-        <div class="pub-modal-figure">
-          <img src="${article.image}" alt="${article.title}">
-          <div class="pub-modal-caption">${article.imageCaption}</div>
-        </div>
-
-        <div class="pub-modal-body">
-          ${article.body.slice(0, 2).map(p => `<p>${p}</p>`).join('')}
-        </div>
-
-        ${article.diagram ? `
-          <div class="pub-modal-figure">
-            ${article.diagram}
-            <div class="pub-modal-caption">${article.diagramCaption}</div>
-          </div>
-        ` : ''}
-
-        <div class="pub-modal-body">
-          ${article.body.slice(2).map(p => `<p>${p}</p>`).join('')}
-        </div>
-
-        <div class="pub-citations-box">
-          <h4>Primary References</h4>
-          <ul>
-            ${article.citations.map((cite, idx) => `<li>[${idx + 1}] ${cite}</li>`).join('')}
-          </ul>
-        </div>
-      </div>
-    </div>
-  `;
-
-  modal.onclick = window.closePublicationModal;
-  modal.classList.add('active');
-  document.body.style.overflow = 'hidden';
-};
-
-window.openVisualModal = function(visualId) {
-  const visual = VISUAL_EXPLAINERS.find(v => v.id === visualId);
-  if (!visual) return;
-
-  const linkedArticle = ARTICLES.find(a => a.id === visual.linkedArticleId);
-  const modal = ensureModal();
-
-  modal.innerHTML = `
-    <div class="pub-modal-dialog" onclick="event.stopPropagation()">
-      <div class="pub-modal-header">
-        <span class="eyebrow">${visual.figureNumber} · ${visual.discipline}</span>
-        <button type="button" class="pub-modal-close" onclick="closePublicationModal()" aria-label="Close">✕</button>
-      </div>
-      <div class="pub-modal-scroll">
-        <div>
-          <h2 style="font-size: clamp(1.45rem, 2.5vw, 2rem); margin-bottom: 0.45rem;">${visual.title}</h2>
-          <p>${visual.subtitle}</p>
-        </div>
-
-        <div class="pub-modal-figure">
-          ${visual.svg ? visual.svg : `<img src="${visual.image}" alt="${visual.title}">`}
-          <div class="pub-modal-caption">${visual.caption}</div>
-        </div>
-
-        ${linkedArticle ? `
-          <div style="border-top: 1px solid var(--color-grey); padding-top: 1.15rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-            <div>
-              <span class="meta-tag">Companion Research Article</span>
-              <div style="font-family: var(--font-serif); font-size: 1.12rem; font-weight: 600; margin-top: 0.25rem;">${linkedArticle.title}</div>
-            </div>
-            <button type="button" class="btn-primary" onclick="openArticleReader('${linkedArticle.id}')">Read Full Article →</button>
-          </div>
-        ` : ''}
-      </div>
-    </div>
-  `;
-
-  modal.onclick = window.closePublicationModal;
-  modal.classList.add('active');
-  document.body.style.overflow = 'hidden';
-};
 
 // ==========================================================================
 // Boot & Mobile Menu
@@ -643,7 +617,6 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeMobileMenu();
-      window.closePublicationModal?.();
     }
   });
 });

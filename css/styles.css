@@ -271,12 +271,12 @@ p.lead {
 .site-nav-links {
   display: flex;
   align-items: center;
-  gap: clamp(1rem, 2vw, 1.85rem);
+  gap: clamp(0.7rem, 1.3vw, 1.25rem);
 }
 
 .site-nav-links .nav-link {
   font-family: var(--font-sans);
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   font-weight: 500;
   color: var(--color-black);
   padding: 0.35rem 0;
@@ -331,7 +331,7 @@ p.lead {
   display: none !important;
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   .site-nav-links,
   .navbar-cta {
     display: none;
@@ -348,10 +348,15 @@ p.lead {
     padding: 1.5rem var(--container-pad) 2rem;
     flex-direction: column;
     justify-content: space-between;
+    overflow-y: auto;
+    visibility: hidden;
+    pointer-events: none;
     transform: translateY(-100%) !important;
-    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s;
   }
   .mobile-menu-drawer.active {
+    visibility: visible;
+    pointer-events: auto;
     transform: translateY(0) !important;
   }
   .mobile-drawer-top {
@@ -371,12 +376,13 @@ p.lead {
   .mobile-nav-links {
     display: flex;
     flex-direction: column;
-    gap: 1.1rem;
+    gap: 0.65rem;
+    margin: 1rem 0;
   }
   .mobile-nav-links a {
     font-family: var(--font-serif);
-    font-size: 1.65rem;
-    padding-bottom: 0.65rem;
+    font-size: 1.35rem;
+    padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--color-grey);
   }
   .mobile-drawer-footer {
@@ -1079,7 +1085,7 @@ p.lead {
 
 .footer-top {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1.5fr;
+  grid-template-columns: 1.5fr 1fr 1.5fr;
   gap: 2.5rem;
   padding-bottom: 2.5rem;
   border-bottom: 1px solid var(--color-grey);
