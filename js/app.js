@@ -140,27 +140,6 @@ const SECTION_META = {
     heroAlt: 'Molecular structure model and laboratory glassware on a modern bench',
     seoTitle: 'Mini Review · Review Articles · Mishita Maggo',
     seoDescription: 'Concise scientific review of a focused biomedical or healthcare subject.',
-    nextRoute: '/research-article',
-    nextLabel: 'Research Article →'
-  },
-  'research-article': {
-    route: 'research-article',
-    parentRoute: null,
-    category: 'Research Article',
-    eyebrow: 'Original Research',
-    title: 'Research Article',
-    description: 'Presents original scientific findings.',
-    details: 'Research articles report original experimental, computational, or observational studies. Each piece documents a clear objective, reproducible methods, primary results, and a balanced discussion comparing findings against prior literature and study limitations.',
-    scope: [
-      'Reports original laboratory, computational, or observational data',
-      'Provides transparent methods, controls, and statistical analyses',
-      'Clearly separates observed results from interpretive discussion'
-    ],
-    structure: 'Abstract · Introduction · Methods · Results · Discussion · Limitations · References',
-    heroImage: 'assets/images/science/hero_biotech_lab.jpg',
-    heroAlt: 'Biotechnology laboratory bench with microscope objective and microfluidic slides',
-    seoTitle: 'Research Article · Mishita Maggo',
-    seoDescription: 'Original scientific findings in biotechnology, molecular biology, and healthcare research.',
     nextRoute: '/blog',
     nextLabel: 'Blog →'
   },
@@ -196,15 +175,6 @@ const HOME_CARDS = [
     heroImage: 'assets/images/science/cellular_microscopy.jpg',
     heroAlt: 'Fluorescence microscopy representing scientific review synthesis',
     footerLeft: 'Explore 5 Formats'
-  },
-  {
-    route: 'research-article',
-    eyebrow: 'Original Research',
-    title: 'Research Article',
-    description: 'Presents original scientific findings.',
-    heroImage: 'assets/images/science/hero_biotech_lab.jpg',
-    heroAlt: 'Biotechnology laboratory bench with microscope objective and microfluidic slides',
-    footerLeft: 'Category Description'
   },
   {
     route: 'blog',
@@ -305,7 +275,6 @@ function getRouteFromPath(pathname) {
     return 'review-articles';
   }
   if (REVIEW_SLUGS.includes(head)) return head;
-  if (head === 'research-article') return 'research-article';
   if (head === 'blog' || head === 'journal' || head === 'articles') return 'blog';
   if (head === 'contact' || head === 'inquiries') return 'contact';
   return 'home';
@@ -469,7 +438,7 @@ function renderHome(container) {
           <div class="section-header-copy">
             <span class="eyebrow">Explore the Platform</span>
             <h2>Publication Categories</h2>
-            <p>Browse our review article formats, original research articles, and accessible science blog.</p>
+            <p>Browse our review article formats and accessible science blog.</p>
           </div>
         </div>
 
@@ -685,7 +654,6 @@ function renderContact(container) {
                 <option value="Scoping Review">Scoping Review</option>
                 <option value="Meta-analysis">Meta-analysis</option>
                 <option value="Mini Review">Mini Review</option>
-                <option value="Research Article">Research Article</option>
                 <option value="Blog">Blog</option>
                 <option value="General Editorial">General Editorial &amp; Collaboration</option>
               </select>
