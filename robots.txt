@@ -1,6 +1,7 @@
-# robots.txt for Mishita Maggo Biotechnology & Healthcare Education Publication
+# robots.txt for Mishita Maggo | Biotechnology & Healthcare Education Publication
 User-agent: *
 Allow: /
+Disallow: /assets/images/designs/
 
 # Sitemap
-Sitemap: https://mishitamaggo.github.io/Maggo/sitemap.xml
+Sitemap: https://mishitamaggo.com/sitemap.xml
